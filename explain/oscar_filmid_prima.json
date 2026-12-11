@@ -1,0 +1,85 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "progetto_dms.oscar",
+    "parsedQuery": {
+      "FilmId": {
+        "$eq": "tt0105323"
+      }
+    },
+    "indexFilterSet": false,
+    "queryHash": "68725659",
+    "planCacheShapeHash": "68725659",
+    "planCacheKey": "F94EDCF7",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 65,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "COLLSCAN",
+      "filter": {
+        "FilmId": {
+          "$eq": "tt0105323"
+        }
+      },
+      "nss": "progetto_dms.oscar",
+      "direction": "forward"
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 1,
+    "executionTimeMillis": 1,
+    "executionTimeMicros": 1096,
+    "totalKeysExamined": 0,
+    "totalDocsExamined": 1945,
+    "executionStages": {
+      "isCached": false,
+      "stage": "COLLSCAN",
+      "filter": {
+        "FilmId": {
+          "$eq": "tt0105323"
+        }
+      },
+      "nReturned": 1,
+      "executionTimeMillisEstimate": 0,
+      "works": 1946,
+      "advanced": 1,
+      "needTime": 1944,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "nss": "progetto_dms.oscar",
+      "direction": "forward",
+      "docsExamined": 1945,
+      "seeks": 0
+    }
+  },
+  "queryShapeHash": "14A19086D73994DC0731224F2AFF9D608231C496F6F3B83FF2925093B48001AF",
+  "command": {
+    "find": "oscar",
+    "filter": {
+      "FilmId": "tt0105323"
+    },
+    "$db": "progetto_dms"
+  },
+  "serverInfo": {
+    "host": "MacBook-Air-di-Daniele-3.local",
+    "port": 27017,
+    "version": "9.0.4",
+    "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0
+}

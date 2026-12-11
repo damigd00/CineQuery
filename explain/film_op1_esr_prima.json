@@ -1,0 +1,193 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "progetto_dms.film",
+    "parsedQuery": {
+      "$and": [
+        {
+          "generi": {
+            "$eq": "Sci-Fi"
+          }
+        },
+        {
+          "anno": {
+            "$gte": 2010
+          }
+        },
+        {
+          "valutazioni.numero_voti": {
+            "$gte": 10000
+          }
+        },
+        {
+          "valutazioni.voto_medio": {
+            "$gte": 7.5
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "720F3CEB",
+    "planCacheShapeHash": "720F3CEB",
+    "planCacheKey": "F61F8BFE",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 113,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "SORT",
+      "sortPattern": {
+        "valutazioni.voto_medio": -1,
+        "valutazioni.numero_voti": -1
+      },
+      "memLimit": 104857600,
+      "limitAmount": 20,
+      "type": "simple",
+      "inputStage": {
+        "stage": "COLLSCAN",
+        "filter": {
+          "$and": [
+            {
+              "generi": {
+                "$eq": "Sci-Fi"
+              }
+            },
+            {
+              "anno": {
+                "$gte": 2010
+              }
+            },
+            {
+              "valutazioni.numero_voti": {
+                "$gte": 10000
+              }
+            },
+            {
+              "valutazioni.voto_medio": {
+                "$gte": 7.5
+              }
+            }
+          ]
+        },
+        "nss": "progetto_dms.film",
+        "direction": "forward"
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 20,
+    "executionTimeMillis": 293,
+    "executionTimeMicros": 293055,
+    "totalKeysExamined": 0,
+    "totalDocsExamined": 754968,
+    "executionStages": {
+      "isCached": false,
+      "stage": "SORT",
+      "nReturned": 20,
+      "executionTimeMillisEstimate": 267,
+      "works": 754990,
+      "advanced": 20,
+      "needTime": 754969,
+      "needYield": 0,
+      "saveState": 10,
+      "restoreState": 10,
+      "isEOF": 1,
+      "sortPattern": {
+        "valutazioni.voto_medio": -1,
+        "valutazioni.numero_voti": -1
+      },
+      "memLimit": 104857600,
+      "limitAmount": 20,
+      "type": "simple",
+      "totalDataSizeSorted": 43961,
+      "usedDisk": false,
+      "spills": 0,
+      "spilledRecords": 0,
+      "spilledBytes": 0,
+      "spilledDataStorageSize": 0,
+      "peakTrackedMemBytes": 44145,
+      "inputStage": {
+        "stage": "COLLSCAN",
+        "filter": {
+          "$and": [
+            {
+              "generi": {
+                "$eq": "Sci-Fi"
+              }
+            },
+            {
+              "anno": {
+                "$gte": 2010
+              }
+            },
+            {
+              "valutazioni.numero_voti": {
+                "$gte": 10000
+              }
+            },
+            {
+              "valutazioni.voto_medio": {
+                "$gte": 7.5
+              }
+            }
+          ]
+        },
+        "nReturned": 31,
+        "executionTimeMillisEstimate": 262,
+        "works": 754969,
+        "advanced": 31,
+        "needTime": 754937,
+        "needYield": 0,
+        "saveState": 10,
+        "restoreState": 10,
+        "isEOF": 1,
+        "nss": "progetto_dms.film",
+        "direction": "forward",
+        "docsExamined": 754968,
+        "seeks": 0
+      }
+    }
+  },
+  "queryShapeHash": "98F4ACAAA4BBAE40C5417287E0EBA5F6B9140E8185426D96D557B528D6BA4C70",
+  "peakTrackedMemBytes": 44145,
+  "command": {
+    "find": "film",
+    "filter": {
+      "generi": "Sci-Fi",
+      "anno": {
+        "$gte": 2010
+      },
+      "valutazioni.voto_medio": {
+        "$gte": 7.5
+      },
+      "valutazioni.numero_voti": {
+        "$gte": 10000
+      }
+    },
+    "sort": {
+      "valutazioni.voto_medio": -1,
+      "valutazioni.numero_voti": -1
+    },
+    "limit": 20,
+    "$db": "progetto_dms"
+  },
+  "serverInfo": {
+    "host": "MacBook-Air-di-Daniele-3.local",
+    "port": 27017,
+    "version": "9.0.4",
+    "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0
+}

@@ -1,0 +1,131 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "progetto_dms.finanze",
+    "parsedQuery": {
+      "imdb_id": {
+        "$eq": "tt1375666"
+      }
+    },
+    "indexFilterSet": false,
+    "queryHash": "28BAE5F7",
+    "planCacheShapeHash": "28BAE5F7",
+    "planCacheKey": "F314134F",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 124,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "FETCH",
+      "nss": "progetto_dms.finanze",
+      "inputStage": {
+        "stage": "IXSCAN",
+        "nss": "progetto_dms.finanze",
+        "keyPattern": {
+          "imdb_id": 1
+        },
+        "indexName": "idx_finanze_imdb_id",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "imdb_id": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "imdb_id": [
+            "[\"tt1375666\", \"tt1375666\"]"
+          ]
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 1,
+    "executionTimeMillis": 1,
+    "executionTimeMicros": 1115,
+    "totalKeysExamined": 1,
+    "totalDocsExamined": 1,
+    "executionStages": {
+      "isCached": false,
+      "stage": "FETCH",
+      "nReturned": 1,
+      "executionTimeMillisEstimate": 0,
+      "works": 2,
+      "advanced": 1,
+      "needTime": 0,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "nss": "progetto_dms.finanze",
+      "docsExamined": 1,
+      "alreadyHasObj": 0,
+      "inputStage": {
+        "stage": "IXSCAN",
+        "nReturned": 1,
+        "executionTimeMillisEstimate": 0,
+        "works": 2,
+        "advanced": 1,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "nss": "progetto_dms.finanze",
+        "keyPattern": {
+          "imdb_id": 1
+        },
+        "indexName": "idx_finanze_imdb_id",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "imdb_id": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "imdb_id": [
+            "[\"tt1375666\", \"tt1375666\"]"
+          ]
+        },
+        "keysExamined": 1,
+        "seeks": 1,
+        "dupsTested": 0,
+        "dupsDropped": 0,
+        "peakTrackedMemBytes": 0
+      }
+    }
+  },
+  "queryShapeHash": "4261E4B6B6174C3FC12672BEEE7F845D7645B723B7B815A9A6AE0E28E20325E2",
+  "command": {
+    "find": "finanze",
+    "filter": {
+      "imdb_id": "tt1375666"
+    },
+    "$db": "progetto_dms"
+  },
+  "serverInfo": {
+    "host": "MacBook-Air-di-Daniele-3.local",
+    "port": 27017,
+    "version": "9.0.4",
+    "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0
+}

@@ -1,0 +1,8002 @@
+[
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38596"
+    },
+    "imdb_id": "tt8633478",
+    "budget": 1000000.0,
+    "revenue": 5491510.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36f9e"
+    },
+    "imdb_id": "tt0455407",
+    "budget": 20000000.0,
+    "revenue": 54956140.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36fd0"
+    },
+    "imdb_id": "tt0072271",
+    "budget": 140000.0,
+    "revenue": 30926225.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38422"
+    },
+    "imdb_id": "tt7549996",
+    "budget": 10000000.0,
+    "revenue": 38981322.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35e8e"
+    },
+    "imdb_id": "tt0086993",
+    "budget": 25000000.0,
+    "revenue": 8613462.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a383ab"
+    },
+    "imdb_id": "tt6967980",
+    "budget": 2740700.0,
+    "revenue": 8050806.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a378ca"
+    },
+    "imdb_id": "tt0023151",
+    "budget": 621000.0,
+    "revenue": 732000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37284"
+    },
+    "imdb_id": "tt0101465",
+    "budget": 11000000.0,
+    "revenue": 8211952.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37a09"
+    },
+    "imdb_id": "tt0092220",
+    "budget": 2500000.0,
+    "revenue": 19367.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36a37"
+    },
+    "imdb_id": "tt0101757",
+    "budget": 10000000.0,
+    "revenue": 25196249.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35b49"
+    },
+    "imdb_id": "tt0061418",
+    "budget": 2500000.0,
+    "revenue": 70000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36d76"
+    },
+    "imdb_id": "tt1135084",
+    "budget": 32000000.0,
+    "revenue": 80205382.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a382fc"
+    },
+    "imdb_id": "tt5294550",
+    "budget": 50000000.0,
+    "revenue": 56996304.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36081"
+    },
+    "imdb_id": "tt0348333",
+    "budget": 3000000.0,
+    "revenue": 18637690.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a369af"
+    },
+    "imdb_id": "tt0034172",
+    "budget": 821000.0,
+    "revenue": 2301000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a367d9"
+    },
+    "imdb_id": "tt0104438",
+    "budget": 25000000.0,
+    "revenue": 35208854.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a364bd"
+    },
+    "imdb_id": "tt0210945",
+    "budget": 30000000.0,
+    "revenue": 136700000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38d76"
+    },
+    "imdb_id": "tt14179630",
+    "budget": 1650000.0,
+    "revenue": 433440.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a368bc"
+    },
+    "imdb_id": "tt0082031",
+    "budget": 7000000.0,
+    "revenue": 95461682.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35a4a"
+    },
+    "imdb_id": "tt0383574",
+    "budget": 200000000.0,
+    "revenue": 1066179747.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3741e"
+    },
+    "imdb_id": "tt0349159",
+    "budget": 2000000.0,
+    "revenue": 1672730.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36295"
+    },
+    "imdb_id": "tt0108255",
+    "budget": 48000000.0,
+    "revenue": 20929518.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38701"
+    },
+    "imdb_id": "tt10731256",
+    "budget": 35000000.0,
+    "revenue": 86700000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38e07"
+    },
+    "imdb_id": "tt33506157",
+    "budget": 30.0,
+    "revenue": 50.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36e6e"
+    },
+    "imdb_id": "tt0120122",
+    "budget": 3000000.0,
+    "revenue": 302204.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38ca0"
+    },
+    "imdb_id": "tt32237111",
+    "budget": 2363450.0,
+    "revenue": 10504000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a380f1"
+    },
+    "imdb_id": "tt1615160",
+    "budget": 35000000.0,
+    "revenue": 145374099.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37b6e"
+    },
+    "imdb_id": "tt2172934",
+    "budget": 28000000.0,
+    "revenue": 53260230.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36340"
+    },
+    "imdb_id": "tt0112792",
+    "budget": 23000000.0,
+    "revenue": 179519401.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a376ae"
+    },
+    "imdb_id": "tt0381487",
+    "budget": 23000000.0,
+    "revenue": 5290177.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35b21"
+    },
+    "imdb_id": "tt0061184",
+    "budget": 7500000.0,
+    "revenue": 33736689.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38a5a"
+    },
+    "imdb_id": "tt0308342",
+    "budget": 6473.0,
+    "revenue": 9062.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35cc1"
+    },
+    "imdb_id": "tt0120868",
+    "budget": 1800000.0,
+    "revenue": 9735799.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3758c"
+    },
+    "imdb_id": "tt1478964",
+    "budget": 13000000.0,
+    "revenue": 6333688.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37a2f"
+    },
+    "imdb_id": "tt1781784",
+    "budget": 225000.0,
+    "revenue": 111300.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36474"
+    },
+    "imdb_id": "tt0097647",
+    "budget": 12500000.0,
+    "revenue": 38956288.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3867e"
+    },
+    "imdb_id": "tt9764362",
+    "budget": 35000000.0,
+    "revenue": 79628200.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a384f0"
+    },
+    "imdb_id": "tt8237172",
+    "budget": 1863258.0,
+    "revenue": 4223384.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38aab"
+    },
+    "imdb_id": "tt16532108",
+    "budget": 10000.0,
+    "revenue": 3000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36dc1"
+    },
+    "imdb_id": "tt0100594",
+    "budget": 25000000.0,
+    "revenue": 2075084.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37c29"
+    },
+    "imdb_id": "tt1273221",
+    "budget": 8000000.0,
+    "revenue": 487420.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38802"
+    },
+    "imdb_id": "tt30144254",
+    "budget": 4500.0,
+    "revenue": 6500.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36af5"
+    },
+    "imdb_id": "tt0297721",
+    "budget": 1250000.0,
+    "revenue": 6776921.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35c7a"
+    },
+    "imdb_id": "tt0113277",
+    "budget": 60000000.0,
+    "revenue": 187400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36fe7"
+    },
+    "imdb_id": "tt0239986",
+    "budget": 1000000.0,
+    "revenue": 2402459.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35f1b"
+    },
+    "imdb_id": "tt0093412",
+    "budget": 600000.0,
+    "revenue": 1400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3871d"
+    },
+    "imdb_id": "tt10065694",
+    "budget": 15000000.0,
+    "revenue": 7060384.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37526"
+    },
+    "imdb_id": "tt0431461",
+    "budget": 1000000.0,
+    "revenue": 11455.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3785d"
+    },
+    "imdb_id": "tt1876451",
+    "budget": 14000000.0,
+    "revenue": 24637469.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a379d1"
+    },
+    "imdb_id": "tt2058107",
+    "budget": 18000000.0,
+    "revenue": 24174885.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a373f4"
+    },
+    "imdb_id": "tt1018789",
+    "budget": 5730000.0,
+    "revenue": 295000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a384a8"
+    },
+    "imdb_id": "tt8396188",
+    "budget": 2179800.0,
+    "revenue": 36837802.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37da9"
+    },
+    "imdb_id": "tt0021324",
+    "budget": 103000.0,
+    "revenue": 204000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3868d"
+    },
+    "imdb_id": "tt3067166",
+    "budget": 200000.0,
+    "revenue": 2500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36327"
+    },
+    "imdb_id": "tt0800039",
+    "budget": 30000000.0,
+    "revenue": 105173115.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38837"
+    },
+    "imdb_id": "tt9517302",
+    "budget": 12000.0,
+    "revenue": 3500.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37ba9"
+    },
+    "imdb_id": "tt2554274",
+    "budget": 55000000.0,
+    "revenue": 74700000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37792"
+    },
+    "imdb_id": "tt0114386",
+    "budget": 2065827.0,
+    "revenue": 3150387.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a387b7"
+    },
+    "imdb_id": "tt3227034",
+    "budget": 280000.0,
+    "revenue": 2000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a374fa"
+    },
+    "imdb_id": "tt0760329",
+    "budget": 40000000.0,
+    "revenue": 103967384.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a382a8"
+    },
+    "imdb_id": "tt6878038",
+    "budget": 12820005.0,
+    "revenue": 81927980.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a366cb"
+    },
+    "imdb_id": "tt0424205",
+    "budget": 22000000.0,
+    "revenue": 17709155.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38ad1"
+    },
+    "imdb_id": "tt22041854",
+    "budget": 20000000.0,
+    "revenue": 30140906.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36ecd"
+    },
+    "imdb_id": "tt1185431",
+    "budget": 10000000.0,
+    "revenue": 2500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37343"
+    },
+    "imdb_id": "tt0038927",
+    "budget": 427000.0,
+    "revenue": 732000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a363ac"
+    },
+    "imdb_id": "tt0284978",
+    "budget": 7500000.0,
+    "revenue": 898365.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38af6"
+    },
+    "imdb_id": "tt3402138",
+    "budget": 42000000.0,
+    "revenue": 102147396.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a365a1"
+    },
+    "imdb_id": "tt0115907",
+    "budget": 40000000.0,
+    "revenue": 33440204.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a374d7"
+    },
+    "imdb_id": "tt1796657",
+    "budget": 3000000.0,
+    "revenue": 20157447.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36a1a"
+    },
+    "imdb_id": "tt0134618",
+    "budget": 28000000.0,
+    "revenue": 8891623.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37445"
+    },
+    "imdb_id": "tt0076809",
+    "budget": 750000.0,
+    "revenue": 3000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37f15"
+    },
+    "imdb_id": "tt1629242",
+    "budget": 8000000.0,
+    "revenue": 82230.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a381c7"
+    },
+    "imdb_id": "tt5834262",
+    "budget": 15000000.0,
+    "revenue": 12371132.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37241"
+    },
+    "imdb_id": "tt1667838",
+    "budget": 4400000.0,
+    "revenue": 12000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a387a5"
+    },
+    "imdb_id": "tt7059626",
+    "budget": 714285.0,
+    "revenue": 17214.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38179"
+    },
+    "imdb_id": "tt4899880",
+    "budget": 89000.0,
+    "revenue": 72000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38bf8"
+    },
+    "imdb_id": "tt19284176",
+    "budget": 15000.0,
+    "revenue": 28000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37c5f"
+    },
+    "imdb_id": "tt2585840",
+    "budget": 2200000.0,
+    "revenue": 1444235.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38d0a"
+    },
+    "imdb_id": "tt0372604",
+    "budget": 1000000.0,
+    "revenue": 100000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a384bc"
+    },
+    "imdb_id": "tt0441881",
+    "budget": 23934823.0,
+    "revenue": 2078370.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36e52"
+    },
+    "imdb_id": "tt0396190",
+    "budget": 7800000.0,
+    "revenue": 326563.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38a35"
+    },
+    "imdb_id": "tt15028676",
+    "budget": 2156845.0,
+    "revenue": 3813746.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38530"
+    },
+    "imdb_id": "tt7901384",
+    "budget": 10000.0,
+    "revenue": 10000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a368fd"
+    },
+    "imdb_id": "tt0406650",
+    "budget": 6800000.0,
+    "revenue": 351401.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35b08"
+    },
+    "imdb_id": "tt0163025",
+    "budget": 93000000.0,
+    "revenue": 368780809.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a360db"
+    },
+    "imdb_id": "tt1080016",
+    "budget": 90000000.0,
+    "revenue": 886686817.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a370d9"
+    },
+    "imdb_id": "tt0363290",
+    "budget": 1200000.0,
+    "revenue": 750000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3649b"
+    },
+    "imdb_id": "tt0204175",
+    "budget": 16000000.0,
+    "revenue": 20627372.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37f87"
+    },
+    "imdb_id": "tt2368619",
+    "budget": 20000000.0,
+    "revenue": 14397593.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36097"
+    },
+    "imdb_id": "tt0080934",
+    "budget": 22000000.0,
+    "revenue": 15700000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3747e"
+    },
+    "imdb_id": "tt1772240",
+    "budget": 5000000.0,
+    "revenue": 25562924.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a369b3"
+    },
+    "imdb_id": "tt0104647",
+    "budget": 10000000.0,
+    "revenue": 21142815.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3783c"
+    },
+    "imdb_id": "tt1440732",
+    "budget": 9000000.0,
+    "revenue": 8303261.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a382b4"
+    },
+    "imdb_id": "tt5113044",
+    "budget": 85000000.0,
+    "revenue": 940203765.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3824b"
+    },
+    "imdb_id": "tt5614612",
+    "budget": 4000000.0,
+    "revenue": 1440000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37962"
+    },
+    "imdb_id": "tt0030989",
+    "budget": 1374000.0,
+    "revenue": 2736000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a362d6"
+    },
+    "imdb_id": "tt0120701",
+    "budget": 60000000.0,
+    "revenue": 12069719.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35ad1"
+    },
+    "imdb_id": "tt0055312",
+    "budget": 2900000.0,
+    "revenue": 5000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3822b"
+    },
+    "imdb_id": "tt9015178",
+    "budget": 6000000.0,
+    "revenue": 11000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36583"
+    },
+    "imdb_id": "tt0073540",
+    "budget": 460000.0,
+    "revenue": 5125000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35da5"
+    },
+    "imdb_id": "tt0230838",
+    "budget": 40000000.0,
+    "revenue": 65754228.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37e05"
+    },
+    "imdb_id": "tt3102440",
+    "budget": 25000000.0,
+    "revenue": 6015494.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3736b"
+    },
+    "imdb_id": "tt0117991",
+    "budget": 5000000.0,
+    "revenue": 33000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a373a9"
+    },
+    "imdb_id": "tt0430377",
+    "budget": 12000000.0,
+    "revenue": 641473.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36344"
+    },
+    "imdb_id": "tt0810928",
+    "budget": 2200000.0,
+    "revenue": 388390.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35a92"
+    },
+    "imdb_id": "tt0099487",
+    "budget": 20000000.0,
+    "revenue": 86024005.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36310"
+    },
+    "imdb_id": "tt0414951",
+    "budget": 900000.0,
+    "revenue": 381420.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36f94"
+    },
+    "imdb_id": "tt0113394",
+    "budget": 50.0,
+    "revenue": 83.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38e54"
+    },
+    "imdb_id": "tt37741658",
+    "budget": 100.0,
+    "revenue": 10000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a363ff"
+    },
+    "imdb_id": "tt0107254",
+    "budget": 3000000.0,
+    "revenue": 15935068.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a360ab"
+    },
+    "imdb_id": "tt0119535",
+    "budget": 12000000.0,
+    "revenue": 14633270.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3725b"
+    },
+    "imdb_id": "tt0145394",
+    "budget": 891000.0,
+    "revenue": 229000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3852a"
+    },
+    "imdb_id": "tt7587604",
+    "budget": 38504400.0,
+    "revenue": 3310000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37e91"
+    },
+    "imdb_id": "tt4276752",
+    "budget": 37000000.0,
+    "revenue": 278300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3776f"
+    },
+    "imdb_id": "tt0040970",
+    "budget": 500000.0,
+    "revenue": 250000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36138"
+    },
+    "imdb_id": "tt0271367",
+    "budget": 30000000.0,
+    "revenue": 45900000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3812a"
+    },
+    "imdb_id": "tt4254584",
+    "budget": 10000000.0,
+    "revenue": 150191.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36eb1"
+    },
+    "imdb_id": "tt0056860",
+    "budget": 300000.0,
+    "revenue": 2300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35d57"
+    },
+    "imdb_id": "tt0112722",
+    "budget": 20000000.0,
+    "revenue": 32000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37d68"
+    },
+    "imdb_id": "tt2398231",
+    "budget": 16000000.0,
+    "revenue": 3442853.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36a43"
+    },
+    "imdb_id": "tt0892782",
+    "budget": 175000000.0,
+    "revenue": 381509870.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36d69"
+    },
+    "imdb_id": "tt1233227",
+    "budget": 11000000.0,
+    "revenue": 69752402.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36882"
+    },
+    "imdb_id": "tt0290332",
+    "budget": 7000000.0,
+    "revenue": 10229331.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38de0"
+    },
+    "imdb_id": "tt35524793",
+    "budget": 4000000.0,
+    "revenue": 5168044.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35e0f"
+    },
+    "imdb_id": "tt0120784",
+    "budget": 90000000.0,
+    "revenue": 161626121.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3785f"
+    },
+    "imdb_id": "tt0105811",
+    "budget": 30000000.0,
+    "revenue": 11124122.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38a08"
+    },
+    "imdb_id": "tt7130916",
+    "budget": 8000000.0,
+    "revenue": 1472114.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38cef"
+    },
+    "imdb_id": "tt28535715",
+    "budget": 60000000.0,
+    "revenue": 39069746.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a371a1"
+    },
+    "imdb_id": "tt1385826",
+    "budget": 50200000.0,
+    "revenue": 127900000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36368"
+    },
+    "imdb_id": "tt0291341",
+    "budget": 2750000.0,
+    "revenue": 7310206.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3795a"
+    },
+    "imdb_id": "tt0028661",
+    "budget": 960000.0,
+    "revenue": 1200000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a386df"
+    },
+    "imdb_id": "tt10620868",
+    "budget": 6300000.0,
+    "revenue": 13416285.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a361e2"
+    },
+    "imdb_id": "tt0114508",
+    "budget": 35000000.0,
+    "revenue": 113400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3837b"
+    },
+    "imdb_id": "tt7037566",
+    "budget": 550000.0,
+    "revenue": 13392049.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3625a"
+    },
+    "imdb_id": "tt0242193",
+    "budget": 2100000.0,
+    "revenue": 480811.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36fa2"
+    },
+    "imdb_id": "tt0206917",
+    "budget": 20170000.0,
+    "revenue": 1800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37c85"
+    },
+    "imdb_id": "tt2140379",
+    "budget": 26000000.0,
+    "revenue": 31807156.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37975"
+    },
+    "imdb_id": "tt0359950",
+    "budget": 90000000.0,
+    "revenue": 188133322.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a365d4"
+    },
+    "imdb_id": "tt0089560",
+    "budget": 7500000.0,
+    "revenue": 48230162.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a366c5"
+    },
+    "imdb_id": "tt0417001",
+    "budget": 30000000.0,
+    "revenue": 58405313.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a364ac"
+    },
+    "imdb_id": "tt0057831",
+    "budget": 783000.0,
+    "revenue": 9000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3700c"
+    },
+    "imdb_id": "tt0055572",
+    "budget": 160000.0,
+    "revenue": 100655.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a379ab"
+    },
+    "imdb_id": "tt1891788",
+    "budget": 2100000.0,
+    "revenue": 1073326.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36875"
+    },
+    "imdb_id": "tt1091617",
+    "budget": 3500000.0,
+    "revenue": 7700000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a386ae"
+    },
+    "imdb_id": "tt0209216",
+    "budget": 55000.0,
+    "revenue": 100000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37649"
+    },
+    "imdb_id": "tt1934231",
+    "budget": 4090000.0,
+    "revenue": 18035000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36467"
+    },
+    "imdb_id": "tt0410097",
+    "budget": 8000000.0,
+    "revenue": 23563727.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38aec"
+    },
+    "imdb_id": "tt28228231",
+    "budget": 230000.0,
+    "revenue": 3800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38d2f"
+    },
+    "imdb_id": "tt33014583",
+    "budget": 24000000.0,
+    "revenue": 136599112.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37941"
+    },
+    "imdb_id": "tt0082992",
+    "budget": 11500000.0,
+    "revenue": 5100000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a372bd"
+    },
+    "imdb_id": "tt0064652",
+    "budget": 800000.0,
+    "revenue": 5500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36b5a"
+    },
+    "imdb_id": "tt0974613",
+    "budget": 15000000.0,
+    "revenue": 1143856.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38c17"
+    },
+    "imdb_id": "tt32843325",
+    "budget": 120000000.0,
+    "revenue": 172619925.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38243"
+    },
+    "imdb_id": "tt5691024",
+    "budget": 5500000.0,
+    "revenue": 38830219.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36c12"
+    },
+    "imdb_id": "tt0104670",
+    "budget": 20000000.0,
+    "revenue": 14796494.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36513"
+    },
+    "imdb_id": "tt0243133",
+    "budget": 20000000.0,
+    "revenue": 18918721.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38403"
+    },
+    "imdb_id": "tt11750814",
+    "budget": 5000.0,
+    "revenue": 10000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38c2d"
+    },
+    "imdb_id": "tt35856133",
+    "budget": 25000000.0,
+    "revenue": 13764497.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36db2"
+    },
+    "imdb_id": "tt1179904",
+    "budget": 15000.0,
+    "revenue": 194183034.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a375be"
+    },
+    "imdb_id": "tt0044331",
+    "budget": 1200000.0,
+    "revenue": 7000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38826"
+    },
+    "imdb_id": "tt12718300",
+    "budget": 20000000.0,
+    "revenue": 500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38c85"
+    },
+    "imdb_id": "tt30321146",
+    "budget": 600000.0,
+    "revenue": 4258197.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35eb0"
+    },
+    "imdb_id": "tt0116313",
+    "budget": 26000000.0,
+    "revenue": 116400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36b05"
+    },
+    "imdb_id": "tt0101846",
+    "budget": 18000000.0,
+    "revenue": 21082165.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36f0b"
+    },
+    "imdb_id": "tt0101412",
+    "budget": 6000000.0,
+    "revenue": 869325.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a373c3"
+    },
+    "imdb_id": "tt1337193",
+    "budget": 60000.0,
+    "revenue": 35556.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38145"
+    },
+    "imdb_id": "tt3402236",
+    "budget": 55000000.0,
+    "revenue": 352800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36c82"
+    },
+    "imdb_id": "tt1280567",
+    "budget": 4700002.0,
+    "revenue": 1672292.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35cc2"
+    },
+    "imdb_id": "tt0257231",
+    "budget": 4000000.0,
+    "revenue": 21000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35e17"
+    },
+    "imdb_id": "tt0177971",
+    "budget": 130000000.0,
+    "revenue": 328718434.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3670f"
+    },
+    "imdb_id": "tt0099005",
+    "budget": 35000000.0,
+    "revenue": 57661269.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a389b5"
+    },
+    "imdb_id": "tt15791034",
+    "budget": 4500000.0,
+    "revenue": 45400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a377f4"
+    },
+    "imdb_id": "tt0090753",
+    "budget": 10000000.0,
+    "revenue": 6900000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a373cc"
+    },
+    "imdb_id": "tt1120985",
+    "budget": 1000000.0,
+    "revenue": 15440333.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36df0"
+    },
+    "imdb_id": "tt0452694",
+    "budget": 39000000.0,
+    "revenue": 101344412.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3820e"
+    },
+    "imdb_id": "tt0448694",
+    "budget": 130000000.0,
+    "revenue": 554987477.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38a0c"
+    },
+    "imdb_id": "tt3680638",
+    "budget": 2000.0,
+    "revenue": 500.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3755d"
+    },
+    "imdb_id": "tt1820555",
+    "budget": 3000000.0,
+    "revenue": 1957000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37e0c"
+    },
+    "imdb_id": "tt3485166",
+    "budget": 13000000.0,
+    "revenue": 64400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36ad2"
+    },
+    "imdb_id": "tt0115927",
+    "budget": 5000000.0,
+    "revenue": 548562.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38bac"
+    },
+    "imdb_id": "tt0037044",
+    "budget": 750000.0,
+    "revenue": 900000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37e7a"
+    },
+    "imdb_id": "tt3069954",
+    "budget": 799749.0,
+    "revenue": 1771751.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37aa6"
+    },
+    "imdb_id": "tt0837563",
+    "budget": 21000000.0,
+    "revenue": 113118226.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a378b9"
+    },
+    "imdb_id": "tt1234721",
+    "budget": 120000000.0,
+    "revenue": 242688965.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3789b"
+    },
+    "imdb_id": "tt0330896",
+    "budget": 400000.0,
+    "revenue": 19674902.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36b53"
+    },
+    "imdb_id": "tt0461936",
+    "budget": 5000000.0,
+    "revenue": 15000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36f5e"
+    },
+    "imdb_id": "tt0093073",
+    "budget": 13500000.0,
+    "revenue": 5262047.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36c2e"
+    },
+    "imdb_id": "tt0339135",
+    "budget": 17000000.0,
+    "revenue": 293671.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37459"
+    },
+    "imdb_id": "tt1568338",
+    "budget": 42000000.0,
+    "revenue": 46221189.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35d71"
+    },
+    "imdb_id": "tt0254686",
+    "budget": 6200000.0,
+    "revenue": 6766708.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37b60"
+    },
+    "imdb_id": "tt1114715",
+    "budget": 16300000.0,
+    "revenue": 2800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a388e4"
+    },
+    "imdb_id": "tt14439896",
+    "budget": 4000000.0,
+    "revenue": 21591034.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a373fc"
+    },
+    "imdb_id": "tt0103976",
+    "budget": 27000000.0,
+    "revenue": 14683921.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37040"
+    },
+    "imdb_id": "tt0100911",
+    "budget": 13000000.0,
+    "revenue": 3989297.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37ee3"
+    },
+    "imdb_id": "tt4263482",
+    "budget": 4000000.0,
+    "revenue": 40423945.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a379a8"
+    },
+    "imdb_id": "tt1996310",
+    "budget": 4000000.0,
+    "revenue": 970000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3786c"
+    },
+    "imdb_id": "tt0290249",
+    "budget": 1000000.0,
+    "revenue": 71159.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38583"
+    },
+    "imdb_id": "tt0015876",
+    "budget": 318000.0,
+    "revenue": 674000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36e5b"
+    },
+    "imdb_id": "tt0451069",
+    "budget": 4000000.0,
+    "revenue": 15800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37da3"
+    },
+    "imdb_id": "tt0352495",
+    "budget": 55000.0,
+    "revenue": 100000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36e2a"
+    },
+    "imdb_id": "tt1371630",
+    "budget": 125000.0,
+    "revenue": 1208769.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36135"
+    },
+    "imdb_id": "tt0242423",
+    "budget": 13000000.0,
+    "revenue": 73180723.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36337"
+    },
+    "imdb_id": "tt0250687",
+    "budget": 48000000.0,
+    "revenue": 85498534.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3817e"
+    },
+    "imdb_id": "tt1302006",
+    "budget": 159000000.0,
+    "revenue": 968853.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38649"
+    },
+    "imdb_id": "tt0898935",
+    "budget": 500000.0,
+    "revenue": 65000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38aa5"
+    },
+    "imdb_id": "tt30309698",
+    "budget": 3749000.0,
+    "revenue": 331.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38e08"
+    },
+    "imdb_id": "tt36226184",
+    "budget": 10000.0,
+    "revenue": 11000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a388f5"
+    },
+    "imdb_id": "tt6264558",
+    "budget": 1000000.0,
+    "revenue": 1661.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a386f9"
+    },
+    "imdb_id": "tt5601424",
+    "budget": 21000.0,
+    "revenue": 101211.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36b17"
+    },
+    "imdb_id": "tt0120728",
+    "budget": 8000000.0,
+    "revenue": 3020601.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a376eb"
+    },
+    "imdb_id": "tt1850397",
+    "budget": 14000000.0,
+    "revenue": 10100000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35eaf"
+    },
+    "imdb_id": "tt0101393",
+    "budget": 75000000.0,
+    "revenue": 152368585.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a360a3"
+    },
+    "imdb_id": "tt0119256",
+    "budget": 3000000.0,
+    "revenue": 222559.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3737c"
+    },
+    "imdb_id": "tt1192628",
+    "budget": 135000000.0,
+    "revenue": 245724603.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a372c0"
+    },
+    "imdb_id": "tt0065215",
+    "budget": 5000000.0,
+    "revenue": 14644000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37816"
+    },
+    "imdb_id": "tt1862079",
+    "budget": 750000.0,
+    "revenue": 4424699.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38d72"
+    },
+    "imdb_id": "tt33245761",
+    "budget": 1079884.0,
+    "revenue": 21181760.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35d51"
+    },
+    "imdb_id": "tt0498353",
+    "budget": 10200000.0,
+    "revenue": 35728183.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a373b9"
+    },
+    "imdb_id": "tt1314241",
+    "budget": 2800000.0,
+    "revenue": 510605.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37021"
+    },
+    "imdb_id": "tt0110197",
+    "budget": 30000000.0,
+    "revenue": 3800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37287"
+    },
+    "imdb_id": "tt0100168",
+    "budget": 10000000.0,
+    "revenue": 16153593.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38841"
+    },
+    "imdb_id": "tt13370162",
+    "budget": 1240864.0,
+    "revenue": 2224024.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37c17"
+    },
+    "imdb_id": "tt2358592",
+    "budget": 79000.0,
+    "revenue": 170000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36ed7"
+    },
+    "imdb_id": "tt0078111",
+    "budget": 3500000.0,
+    "revenue": 11600000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38934"
+    },
+    "imdb_id": "tt14849194",
+    "budget": 13000000.0,
+    "revenue": 42513270.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35a9d"
+    },
+    "imdb_id": "tt0095250",
+    "budget": 13500000.0,
+    "revenue": 4000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36b55"
+    },
+    "imdb_id": "tt0073636",
+    "budget": 10000000.0,
+    "revenue": 17594566.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a372ca"
+    },
+    "imdb_id": "tt1511329",
+    "budget": 1200000.0,
+    "revenue": 1675160.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35fcf"
+    },
+    "imdb_id": "tt0065466",
+    "budget": 2090000.0,
+    "revenue": 9000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35c80"
+    },
+    "imdb_id": "tt0317919",
+    "budget": 150000000.0,
+    "revenue": 398479497.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38a42"
+    },
+    "imdb_id": "tt16419074",
+    "budget": 80000000.0,
+    "revenue": 90100000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37eeb"
+    },
+    "imdb_id": "tt0460394",
+    "budget": 179400.0,
+    "revenue": 1500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36c74"
+    },
+    "imdb_id": "tt1093908",
+    "budget": 40000000.0,
+    "revenue": 108394089.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a373be"
+    },
+    "imdb_id": "tt0808306",
+    "budget": 1400000.0,
+    "revenue": 2500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37b2f"
+    },
+    "imdb_id": "tt1014763",
+    "budget": 50000000.0,
+    "revenue": 12951093.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36edc"
+    },
+    "imdb_id": "tt1276105",
+    "budget": 3800000.0,
+    "revenue": 111731.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35bd8"
+    },
+    "imdb_id": "tt0071807",
+    "budget": 7000000.0,
+    "revenue": 97600000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3759a"
+    },
+    "imdb_id": "tt1637706",
+    "budget": 5000000.0,
+    "revenue": 24816118.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38425"
+    },
+    "imdb_id": "tt2395469",
+    "budget": 5782853.0,
+    "revenue": 28299498.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38923"
+    },
+    "imdb_id": "tt14253846",
+    "budget": 3200000.0,
+    "revenue": 631249.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3701b"
+    },
+    "imdb_id": "tt0098471",
+    "budget": 15000000.0,
+    "revenue": 40600000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a388f4"
+    },
+    "imdb_id": "tt10786774",
+    "budget": 6600000.0,
+    "revenue": 15600000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3655a"
+    },
+    "imdb_id": "tt0082406",
+    "budget": 12000000.0,
+    "revenue": 29800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3761d"
+    },
+    "imdb_id": "tt0061089",
+    "budget": 4620000.0,
+    "revenue": 2600000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a381fe"
+    },
+    "imdb_id": "tt1072748",
+    "budget": 3500000.0,
+    "revenue": 44019588.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37dab"
+    },
+    "imdb_id": "tt0281662",
+    "budget": 55000.0,
+    "revenue": 105000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a379cc"
+    },
+    "imdb_id": "tt2277860",
+    "budget": 200000000.0,
+    "revenue": 1029266989.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36634"
+    },
+    "imdb_id": "tt0131369",
+    "budget": 80000000.0,
+    "revenue": 35242897.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3874f"
+    },
+    "imdb_id": "tt10945254",
+    "budget": 1400000.0,
+    "revenue": 3795575.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37d36"
+    },
+    "imdb_id": "tt0491203",
+    "budget": 25000000.0,
+    "revenue": 9204549.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35bfd"
+    },
+    "imdb_id": "tt0083907",
+    "budget": 350000.0,
+    "revenue": 29400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3672c"
+    },
+    "imdb_id": "tt0094142",
+    "budget": 14000000.0,
+    "revenue": 57915972.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a377d5"
+    },
+    "imdb_id": "tt1496422",
+    "budget": 12500000.0,
+    "revenue": 1353868.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35b63"
+    },
+    "imdb_id": "tt0112641",
+    "budget": 50000000.0,
+    "revenue": 116112375.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37742"
+    },
+    "imdb_id": "tt1854564",
+    "budget": 90000000.0,
+    "revenue": 199850315.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38d7d"
+    },
+    "imdb_id": "tt33455099",
+    "budget": 2000000.0,
+    "revenue": 2143645.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37da5"
+    },
+    "imdb_id": "tt1920885",
+    "budget": 4531653.0,
+    "revenue": 84552250.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37083"
+    },
+    "imdb_id": "tt0080771",
+    "budget": 5500000.0,
+    "revenue": 4865000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3725a"
+    },
+    "imdb_id": "tt1219342",
+    "budget": 80000000.0,
+    "revenue": 140073390.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a366e9"
+    },
+    "imdb_id": "tt0110099",
+    "budget": 25000000.0,
+    "revenue": 26381221.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a366b6"
+    },
+    "imdb_id": "tt0104652",
+    "budget": 9200000.0,
+    "revenue": 44600000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35b0d"
+    },
+    "imdb_id": "tt0102536",
+    "budget": 3500000.0,
+    "revenue": 2015810.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36b6c"
+    },
+    "imdb_id": "tt0105810",
+    "budget": 3000000.0,
+    "revenue": 390152.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37ab3"
+    },
+    "imdb_id": "tt1911644",
+    "budget": 13000000.0,
+    "revenue": 68572378.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37308"
+    },
+    "imdb_id": "tt0113234",
+    "budget": 2800000.0,
+    "revenue": 57100.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38a6b"
+    },
+    "imdb_id": "tt20330434",
+    "budget": 13700000.0,
+    "revenue": 10436638.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3659c"
+    },
+    "imdb_id": "tt0095270",
+    "budget": 2000000.0,
+    "revenue": 6671108.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37e92"
+    },
+    "imdb_id": "tt2948840",
+    "budget": 12000000.0,
+    "revenue": 1231606.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a380df"
+    },
+    "imdb_id": "tt4827558",
+    "budget": 8933400.0,
+    "revenue": 2133033.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36411"
+    },
+    "imdb_id": "tt0088933",
+    "budget": 17500000.0,
+    "revenue": 85300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a371cc"
+    },
+    "imdb_id": "tt0100842",
+    "budget": 75000.0,
+    "revenue": 546541.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37cd7"
+    },
+    "imdb_id": "tt3028362",
+    "budget": 7.0,
+    "revenue": 16.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38213"
+    },
+    "imdb_id": "tt3462710",
+    "budget": 12000000.0,
+    "revenue": 17800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37d8a"
+    },
+    "imdb_id": "tt3501994",
+    "budget": 1460000.0,
+    "revenue": 1505000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38785"
+    },
+    "imdb_id": "tt10505316",
+    "budget": 20800000.0,
+    "revenue": 8600000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38839"
+    },
+    "imdb_id": "tt10651230",
+    "budget": 7475000.0,
+    "revenue": 10064347.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36f4b"
+    },
+    "imdb_id": "tt0098503",
+    "budget": 2500000.0,
+    "revenue": 792966.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36928"
+    },
+    "imdb_id": "tt0088000",
+    "budget": 6000000.0,
+    "revenue": 40900000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37705"
+    },
+    "imdb_id": "tt1233334",
+    "budget": 500000.0,
+    "revenue": 769552.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38332"
+    },
+    "imdb_id": "tt1025100",
+    "budget": 140000000.0,
+    "revenue": 173469516.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36cc9"
+    },
+    "imdb_id": "tt0180734",
+    "budget": 32000000.0,
+    "revenue": 40222729.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a360e0"
+    },
+    "imdb_id": "tt0102798",
+    "budget": 48000000.0,
+    "revenue": 390493908.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37a03"
+    },
+    "imdb_id": "tt2389344",
+    "budget": 22361.0,
+    "revenue": 5876918.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38800"
+    },
+    "imdb_id": "tt8691532",
+    "budget": 266937.0,
+    "revenue": 248835.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36a5a"
+    },
+    "imdb_id": "tt0082766",
+    "budget": 5000000.0,
+    "revenue": 19032261.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a364ad"
+    },
+    "imdb_id": "tt0087910",
+    "budget": 9000000.0,
+    "revenue": 8103330.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37e54"
+    },
+    "imdb_id": "tt0258854",
+    "budget": 77575.0,
+    "revenue": 190441.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a385c7"
+    },
+    "imdb_id": "tt1070874",
+    "budget": 35000000.0,
+    "revenue": 107423.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35a91"
+    },
+    "imdb_id": "tt0240772",
+    "budget": 85000000.0,
+    "revenue": 450717150.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3638a"
+    },
+    "imdb_id": "tt0430308",
+    "budget": 40000000.0,
+    "revenue": 46442528.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38823"
+    },
+    "imdb_id": "tt12749596",
+    "budget": 100000.0,
+    "revenue": 443807.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35ebe"
+    },
+    "imdb_id": "tt0022835",
+    "budget": 535000.0,
+    "revenue": 1300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3715e"
+    },
+    "imdb_id": "tt1467304",
+    "budget": 2000000.0,
+    "revenue": 252207.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37c27"
+    },
+    "imdb_id": "tt0087461",
+    "budget": 3000000.0,
+    "revenue": 4000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38563"
+    },
+    "imdb_id": "tt6931414",
+    "budget": 13305000.0,
+    "revenue": 41509280.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a386e9"
+    },
+    "imdb_id": "tt9224104",
+    "budget": 129000000.0,
+    "revenue": 398500317.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38897"
+    },
+    "imdb_id": "tt11613746",
+    "budget": 3404274.0,
+    "revenue": 1163538.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36146"
+    },
+    "imdb_id": "tt0098084",
+    "budget": 11500000.0,
+    "revenue": 57500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37951"
+    },
+    "imdb_id": "tt1786751",
+    "budget": 5000000.0,
+    "revenue": 40400.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a371c2"
+    },
+    "imdb_id": "tt1375670",
+    "budget": 80000000.0,
+    "revenue": 271457606.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a385ae"
+    },
+    "imdb_id": "tt10481868",
+    "budget": 5000000.0,
+    "revenue": 18529730.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3800a"
+    },
+    "imdb_id": "tt4768764",
+    "budget": 7528230.0,
+    "revenue": 87970000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3604a"
+    },
+    "imdb_id": "tt0338526",
+    "budget": 160000000.0,
+    "revenue": 300257475.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36e92"
+    },
+    "imdb_id": "tt0095626",
+    "budget": 5000000.0,
+    "revenue": 3074681.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37809"
+    },
+    "imdb_id": "tt0032660",
+    "budget": 50.0,
+    "revenue": 60.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a377c5"
+    },
+    "imdb_id": "tt0228277",
+    "budget": 500000.0,
+    "revenue": 2823.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38699"
+    },
+    "imdb_id": "tt10272386",
+    "budget": 6000000.0,
+    "revenue": 21029340.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3798c"
+    },
+    "imdb_id": "tt1904996",
+    "budget": 35000000.0,
+    "revenue": 46216641.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36027"
+    },
+    "imdb_id": "tt0452643",
+    "budget": 9000000.0,
+    "revenue": 6400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37cca"
+    },
+    "imdb_id": "tt2649554",
+    "budget": 18000000.0,
+    "revenue": 7112282.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38bc3"
+    },
+    "imdb_id": "tt26670820",
+    "budget": 15000.0,
+    "revenue": 15000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37aa7"
+    },
+    "imdb_id": "tt1524575",
+    "budget": 13000000.0,
+    "revenue": 1784763.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35a68"
+    },
+    "imdb_id": "tt0092644",
+    "budget": 28000000.0,
+    "revenue": 299965036.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35e08"
+    },
+    "imdb_id": "tt0091828",
+    "budget": 8500000.0,
+    "revenue": 16209459.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38441"
+    },
+    "imdb_id": "tt3985394",
+    "budget": 10000.0,
+    "revenue": 300.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38a9c"
+    },
+    "imdb_id": "tt21276958",
+    "budget": 3700000.0,
+    "revenue": 3663309.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37097"
+    },
+    "imdb_id": "tt0107745",
+    "budget": 13000000.0,
+    "revenue": 6582052.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35e40"
+    },
+    "imdb_id": "tt0094737",
+    "budget": 18000000.0,
+    "revenue": 151927281.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37389"
+    },
+    "imdb_id": "tt0907678",
+    "budget": 10000000.0,
+    "revenue": 1000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38697"
+    },
+    "imdb_id": "tt10039344",
+    "budget": 6500000.0,
+    "revenue": 48021766.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37192"
+    },
+    "imdb_id": "tt1149362",
+    "budget": 21555450.0,
+    "revenue": 11652157.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37f9b"
+    },
+    "imdb_id": "tt4106376",
+    "budget": 66190000.0,
+    "revenue": 2602149.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3648a"
+    },
+    "imdb_id": "tt0116683",
+    "budget": 38000000.0,
+    "revenue": 28946127.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36649"
+    },
+    "imdb_id": "tt0353969",
+    "budget": 2800000.0,
+    "revenue": 26000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3804d"
+    },
+    "imdb_id": "tt4587656",
+    "budget": 10000000.0,
+    "revenue": 63581694.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a385d1"
+    },
+    "imdb_id": "tt9243804",
+    "budget": 15000000.0,
+    "revenue": 18887953.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3731a"
+    },
+    "imdb_id": "tt0101798",
+    "budget": 1003575.0,
+    "revenue": 706131.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35c59"
+    },
+    "imdb_id": "tt0060107",
+    "budget": 1300000.0,
+    "revenue": 24173.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37407"
+    },
+    "imdb_id": "tt1628841",
+    "budget": 165000000.0,
+    "revenue": 389681935.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38867"
+    },
+    "imdb_id": "tt0244659",
+    "budget": 385000.0,
+    "revenue": 140000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36b7d"
+    },
+    "imdb_id": "tt1155053",
+    "budget": 10000000.0,
+    "revenue": 18980744.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3767d"
+    },
+    "imdb_id": "tt0984240",
+    "budget": 500000.0,
+    "revenue": 500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38957"
+    },
+    "imdb_id": "tt13779694",
+    "budget": 500.0,
+    "revenue": 10000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38d4a"
+    },
+    "imdb_id": "tt18764684",
+    "budget": 25.0,
+    "revenue": 17.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35dda"
+    },
+    "imdb_id": "tt0437526",
+    "budget": 6000000.0,
+    "revenue": 1831577.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38c3f"
+    },
+    "imdb_id": "tt28856462",
+    "budget": 60000.0,
+    "revenue": 19601819.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a365b8"
+    },
+    "imdb_id": "tt0115580",
+    "budget": 23000000.0,
+    "revenue": 12800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37310"
+    },
+    "imdb_id": "tt0036628",
+    "budget": 2361000.0,
+    "revenue": 6892000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37ee2"
+    },
+    "imdb_id": "tt4228746",
+    "budget": 1556288.0,
+    "revenue": 1268395.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37feb"
+    },
+    "imdb_id": "tt1082807",
+    "budget": 5000000.0,
+    "revenue": 11792942.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37ac2"
+    },
+    "imdb_id": "tt1540767",
+    "budget": 5000000.0,
+    "revenue": 3377891.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3705c"
+    },
+    "imdb_id": "tt0266747",
+    "budget": 20000000.0,
+    "revenue": 1675706.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3750d"
+    },
+    "imdb_id": "tt0105508",
+    "budget": 250000.0,
+    "revenue": 340147.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37ddb"
+    },
+    "imdb_id": "tt3522806",
+    "budget": 40000000.0,
+    "revenue": 125729635.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35f5d"
+    },
+    "imdb_id": "tt0114388",
+    "budget": 16000000.0,
+    "revenue": 134582776.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36264"
+    },
+    "imdb_id": "tt0122933",
+    "budget": 80000000.0,
+    "revenue": 176885658.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38a2b"
+    },
+    "imdb_id": "tt14663446",
+    "budget": 9000.0,
+    "revenue": 5.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36ae4"
+    },
+    "imdb_id": "tt1155056",
+    "budget": 41000000.0,
+    "revenue": 92000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36897"
+    },
+    "imdb_id": "tt0331933",
+    "budget": 40000000.0,
+    "revenue": 21577624.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38724"
+    },
+    "imdb_id": "tt5986440",
+    "budget": 116000.0,
+    "revenue": 108000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37361"
+    },
+    "imdb_id": "tt1212419",
+    "budget": 50000000.0,
+    "revenue": 107000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a387bc"
+    },
+    "imdb_id": "tt13616980",
+    "budget": 10000000.0,
+    "revenue": 5514627.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35de1"
+    },
+    "imdb_id": "tt0880502",
+    "budget": 3800000.0,
+    "revenue": 17804565.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3811e"
+    },
+    "imdb_id": "tt4651410",
+    "budget": 10500000.0,
+    "revenue": 567064.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35e0e"
+    },
+    "imdb_id": "tt0281364",
+    "budget": 15300000.0,
+    "revenue": 10366360.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3854e"
+    },
+    "imdb_id": "tt3833480",
+    "budget": 18000000.0,
+    "revenue": 2133452.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35c1c"
+    },
+    "imdb_id": "tt0298148",
+    "budget": 150000000.0,
+    "revenue": 932542741.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37599"
+    },
+    "imdb_id": "tt1276104",
+    "budget": 30000000.0,
+    "revenue": 47042000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38c73"
+    },
+    "imdb_id": "tt2347285",
+    "budget": 10000000.0,
+    "revenue": 40262167.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a378b3"
+    },
+    "imdb_id": "tt1934234",
+    "budget": 6453637.0,
+    "revenue": 1800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3896c"
+    },
+    "imdb_id": "tt12349832",
+    "budget": 7000000.0,
+    "revenue": 6680396.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36b24"
+    },
+    "imdb_id": "tt0120772",
+    "budget": 15000000.0,
+    "revenue": 46900000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37e6c"
+    },
+    "imdb_id": "tt4009460",
+    "budget": 500000.0,
+    "revenue": 2783970.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a369e6"
+    },
+    "imdb_id": "tt0327597",
+    "budget": 60000000.0,
+    "revenue": 185860104.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35d22"
+    },
+    "imdb_id": "tt0477347",
+    "budget": 110000000.0,
+    "revenue": 574480841.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35b4e"
+    },
+    "imdb_id": "tt0100935",
+    "budget": 9500000.0,
+    "revenue": 14569027.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3825e"
+    },
+    "imdb_id": "tt6265828",
+    "budget": 100000.0,
+    "revenue": 1929659.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a381e6"
+    },
+    "imdb_id": "tt5722530",
+    "budget": 150000.0,
+    "revenue": 400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a384a2"
+    },
+    "imdb_id": "tt3761144",
+    "budget": 10.0,
+    "revenue": 15.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3645d"
+    },
+    "imdb_id": "tt0110678",
+    "budget": 20000000.0,
+    "revenue": 15340000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35f8c"
+    },
+    "imdb_id": "tt0109676",
+    "budget": 45000000.0,
+    "revenue": 62000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36a5c"
+    },
+    "imdb_id": "tt1142800",
+    "budget": 17500000.0,
+    "revenue": 90508336.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a388fb"
+    },
+    "imdb_id": "tt14444726",
+    "budget": 35000000.0,
+    "revenue": 29048571.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a381ed"
+    },
+    "imdb_id": "tt5715410",
+    "budget": 30000000.0,
+    "revenue": 46372519.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36484"
+    },
+    "imdb_id": "tt0109579",
+    "budget": 12000000.0,
+    "revenue": 8003716.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38d86"
+    },
+    "imdb_id": "tt33381728",
+    "budget": 2200000.0,
+    "revenue": 13913873.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3663c"
+    },
+    "imdb_id": "tt0104036",
+    "budget": 3705538.0,
+    "revenue": 62548947.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38342"
+    },
+    "imdb_id": "tt6712014",
+    "budget": 2800000.0,
+    "revenue": 14000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38cf0"
+    },
+    "imdb_id": "tt34494428",
+    "budget": 500.0,
+    "revenue": 250.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38aba"
+    },
+    "imdb_id": "tt22050754",
+    "budget": 8500000.0,
+    "revenue": 48166448.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3658e"
+    },
+    "imdb_id": "tt0071577",
+    "budget": 6500000.0,
+    "revenue": 26533200.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36ab2"
+    },
+    "imdb_id": "tt0088979",
+    "budget": 10000000.0,
+    "revenue": 7840873.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a376b9"
+    },
+    "imdb_id": "tt1071875",
+    "budget": 57000000.0,
+    "revenue": 132563930.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36b43"
+    },
+    "imdb_id": "tt0408985",
+    "budget": 45000000.0,
+    "revenue": 38399961.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a369cf"
+    },
+    "imdb_id": "tt0419704",
+    "budget": 18000000.0,
+    "revenue": 7365250.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37cfb"
+    },
+    "imdb_id": "tt2836252",
+    "budget": 8358460.0,
+    "revenue": 1922868.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35dd5"
+    },
+    "imdb_id": "tt0325703",
+    "budget": 95000000.0,
+    "revenue": 160099222.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a383d8"
+    },
+    "imdb_id": "tt7334528",
+    "budget": 19000000.0,
+    "revenue": 17700000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35ce0"
+    },
+    "imdb_id": "tt0098724",
+    "budget": 1200000.0,
+    "revenue": 24741667.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38543"
+    },
+    "imdb_id": "tt8574252",
+    "budget": 5500000.0,
+    "revenue": 24340302.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a388e2"
+    },
+    "imdb_id": "tt12921446",
+    "budget": 30000000.0,
+    "revenue": 137055039.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3848f"
+    },
+    "imdb_id": "tt2066051",
+    "budget": 40000000.0,
+    "revenue": 167300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3760f"
+    },
+    "imdb_id": "tt1664664",
+    "budget": 8000000.0,
+    "revenue": 1670477.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38eda"
+    },
+    "imdb_id": "tt46665306",
+    "budget": 85000000.0,
+    "revenue": 877000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38e9c"
+    },
+    "imdb_id": "tt41534445",
+    "budget": 191700000.0,
+    "revenue": 60000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a362dd"
+    },
+    "imdb_id": "tt0401445",
+    "budget": 35000000.0,
+    "revenue": 42064105.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a371c9"
+    },
+    "imdb_id": "tt1535616",
+    "budget": 3000000.0,
+    "revenue": 156362.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37251"
+    },
+    "imdb_id": "tt1226236",
+    "budget": 3600000.0,
+    "revenue": 12014663.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a367cd"
+    },
+    "imdb_id": "tt0119196",
+    "budget": 25000000.0,
+    "revenue": 1700000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36d37"
+    },
+    "imdb_id": "tt0119934",
+    "budget": 25000000.0,
+    "revenue": 777423.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3838b"
+    },
+    "imdb_id": "tt2114504",
+    "budget": 10000000.0,
+    "revenue": 15316635.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38caa"
+    },
+    "imdb_id": "tt28151876",
+    "budget": 100000000.0,
+    "revenue": 433606094.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36e34"
+    },
+    "imdb_id": "tt0186045",
+    "budget": 6000000.0,
+    "revenue": 15427192.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35d29"
+    },
+    "imdb_id": "tt0465494",
+    "budget": 24000000.0,
+    "revenue": 101276318.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a384a1"
+    },
+    "imdb_id": "tt7878846",
+    "budget": 3500000.0,
+    "revenue": 2000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38de2"
+    },
+    "imdb_id": "tt35538033",
+    "budget": 75000000.0,
+    "revenue": 409694135.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3784e"
+    },
+    "imdb_id": "tt1100089",
+    "budget": 24000000.0,
+    "revenue": 19206513.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36b25"
+    },
+    "imdb_id": "tt0275022",
+    "budget": 12000000.0,
+    "revenue": 61141030.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a376e0"
+    },
+    "imdb_id": "tt1621994",
+    "budget": 3800000.0,
+    "revenue": 5400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38afc"
+    },
+    "imdb_id": "tt16227830",
+    "budget": 8.0,
+    "revenue": 1.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35f26"
+    },
+    "imdb_id": "tt0071877",
+    "budget": 1400000.0,
+    "revenue": 35700000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3784d"
+    },
+    "imdb_id": "tt1232200",
+    "budget": 70000000.0,
+    "revenue": 57719093.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35d92"
+    },
+    "imdb_id": "tt0104797",
+    "budget": 34000000.0,
+    "revenue": 48169908.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38abb"
+    },
+    "imdb_id": "tt32986244",
+    "budget": 120000.0,
+    "revenue": 125000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37be3"
+    },
+    "imdb_id": "tt2609222",
+    "budget": 5112027.0,
+    "revenue": 5586646.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36416"
+    },
+    "imdb_id": "tt0120177",
+    "budget": 40000000.0,
+    "revenue": 87840042.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37d76"
+    },
+    "imdb_id": "tt3614530",
+    "budget": 5000000.0,
+    "revenue": 2368937.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35a63"
+    },
+    "imdb_id": "tt0092890",
+    "budget": 6000000.0,
+    "revenue": 214577242.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37ca0"
+    },
+    "imdb_id": "tt3316302",
+    "budget": 3400000.0,
+    "revenue": 7400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38df0"
+    },
+    "imdb_id": "tt28089167",
+    "budget": 4000.0,
+    "revenue": 1490.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38c7d"
+    },
+    "imdb_id": "tt5280308",
+    "budget": 300000.0,
+    "revenue": 1000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3738b"
+    },
+    "imdb_id": "tt1512235",
+    "budget": 2500000.0,
+    "revenue": 1185012.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38b70"
+    },
+    "imdb_id": "tt26237514",
+    "budget": 25000000.0,
+    "revenue": 12165702.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37bd2"
+    },
+    "imdb_id": "tt2379713",
+    "budget": 245000000.0,
+    "revenue": 880707597.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a376ce"
+    },
+    "imdb_id": "tt1637725",
+    "budget": 50000000.0,
+    "revenue": 549368315.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37c91"
+    },
+    "imdb_id": "tt1371150",
+    "budget": 19800000.0,
+    "revenue": 41300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37773"
+    },
+    "imdb_id": "tt1802197",
+    "budget": 23000000.0,
+    "revenue": 7832142.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36709"
+    },
+    "imdb_id": "tt0190374",
+    "budget": 35000000.0,
+    "revenue": 15185241.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36e67"
+    },
+    "imdb_id": "tt0186253",
+    "budget": 2500000.0,
+    "revenue": 1300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a387bd"
+    },
+    "imdb_id": "tt14941698",
+    "budget": 11983950.0,
+    "revenue": 32800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36ffd"
+    },
+    "imdb_id": "tt1234918",
+    "budget": 3500000.0,
+    "revenue": 1209841.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a363f2"
+    },
+    "imdb_id": "tt0281358",
+    "budget": 11800000.0,
+    "revenue": 47494916.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36ba2"
+    },
+    "imdb_id": "tt0106471",
+    "budget": 4000000.0,
+    "revenue": 1796389.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37e41"
+    },
+    "imdb_id": "tt2386502",
+    "budget": 500000.0,
+    "revenue": 28951.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38985"
+    },
+    "imdb_id": "tt15474916",
+    "budget": 17000000.0,
+    "revenue": 217408513.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37ead"
+    },
+    "imdb_id": "tt3038708",
+    "budget": 17500000.0,
+    "revenue": 392166.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3873e"
+    },
+    "imdb_id": "tt11618536",
+    "budget": 80000.0,
+    "revenue": 18370.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38a47"
+    },
+    "imdb_id": "tt19465630",
+    "budget": 1000000.0,
+    "revenue": 881.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3891f"
+    },
+    "imdb_id": "tt12873562",
+    "budget": 10000000.0,
+    "revenue": 33628000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37099"
+    },
+    "imdb_id": "tt0166158",
+    "budget": 4000000.0,
+    "revenue": 6718.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a360b2"
+    },
+    "imdb_id": "tt1024943",
+    "budget": 9100000.0,
+    "revenue": 37707444.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38d4d"
+    },
+    "imdb_id": "tt34621892",
+    "budget": 8988900.0,
+    "revenue": 21722847.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36042"
+    },
+    "imdb_id": "tt0090728",
+    "budget": 25000000.0,
+    "revenue": 11102672.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a379fb"
+    },
+    "imdb_id": "tt0053583",
+    "budget": 1000000.0,
+    "revenue": 2000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37595"
+    },
+    "imdb_id": "tt1596350",
+    "budget": 65000000.0,
+    "revenue": 156974557.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3627a"
+    },
+    "imdb_id": "tt0133385",
+    "budget": 48500000.0,
+    "revenue": 101644060.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a374a3"
+    },
+    "imdb_id": "tt0051133",
+    "budget": 450000.0,
+    "revenue": 8000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38e3c"
+    },
+    "imdb_id": "tt28876088",
+    "budget": 1480000.0,
+    "revenue": 1138387.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3660c"
+    },
+    "imdb_id": "tt0109439",
+    "budget": 40000000.0,
+    "revenue": 72000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38676"
+    },
+    "imdb_id": "tt9531772",
+    "budget": 13000000.0,
+    "revenue": 35000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a378d6"
+    },
+    "imdb_id": "tt0044547",
+    "budget": 1005000.0,
+    "revenue": 1485000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3887c"
+    },
+    "imdb_id": "tt13433802",
+    "budget": 67000000.0,
+    "revenue": 261907653.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a369ce"
+    },
+    "imdb_id": "tt0058404",
+    "budget": 3000000.0,
+    "revenue": 12000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37787"
+    },
+    "imdb_id": "tt2106575",
+    "budget": 6000000.0,
+    "revenue": 628832.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3877a"
+    },
+    "imdb_id": "tt24218194",
+    "budget": 9100000.0,
+    "revenue": 42244414.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38023"
+    },
+    "imdb_id": "tt3863552",
+    "budget": 13000000.0,
+    "revenue": 150000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3729e"
+    },
+    "imdb_id": "tt0085622",
+    "budget": 4500000.0,
+    "revenue": 6000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37bcd"
+    },
+    "imdb_id": "tt2474024",
+    "budget": 3500000.0,
+    "revenue": 292092.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a377eb"
+    },
+    "imdb_id": "tt1535438",
+    "budget": 30000000.0,
+    "revenue": 114281051.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a373dd"
+    },
+    "imdb_id": "tt0290145",
+    "budget": 1000000.0,
+    "revenue": 464000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38dbc"
+    },
+    "imdb_id": "tt34813933",
+    "budget": 20000.0,
+    "revenue": 31000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37a58"
+    },
+    "imdb_id": "tt1392214",
+    "budget": 46000000.0,
+    "revenue": 122127446.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a372b9"
+    },
+    "imdb_id": "tt0019344",
+    "budget": 1000000.0,
+    "revenue": 7000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38ea4"
+    },
+    "imdb_id": "tt1152830",
+    "budget": 10000.0,
+    "revenue": 10000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35c7d"
+    },
+    "imdb_id": "tt0351283",
+    "budget": 75000000.0,
+    "revenue": 542064525.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a385b6"
+    },
+    "imdb_id": "tt9013340",
+    "budget": 3000000.0,
+    "revenue": 885712.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36685"
+    },
+    "imdb_id": "tt0256415",
+    "budget": 30000000.0,
+    "revenue": 180622424.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36410"
+    },
+    "imdb_id": "tt0333780",
+    "budget": 45000000.0,
+    "revenue": 124914842.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36c35"
+    },
+    "imdb_id": "tt0105813",
+    "budget": 22000000.0,
+    "revenue": 9011574.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36ea1"
+    },
+    "imdb_id": "tt0109417",
+    "budget": 15000000.0,
+    "revenue": 3038499.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35fef"
+    },
+    "imdb_id": "tt0431308",
+    "budget": 30000000.0,
+    "revenue": 156835339.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a388bf"
+    },
+    "imdb_id": "tt7445206",
+    "budget": 1700.0,
+    "revenue": 1.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a377be"
+    },
+    "imdb_id": "tt1351685",
+    "budget": 195000000.0,
+    "revenue": 197700000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36717"
+    },
+    "imdb_id": "tt0089092",
+    "budget": 40000000.0,
+    "revenue": 12300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36b39"
+    },
+    "imdb_id": "tt1049405",
+    "budget": 14000000.0,
+    "revenue": 115592.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a370b1"
+    },
+    "imdb_id": "tt1071812",
+    "budget": 25000000.0,
+    "revenue": 23914731.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a389b6"
+    },
+    "imdb_id": "tt0079062",
+    "budget": 170000.0,
+    "revenue": 14000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a380e3"
+    },
+    "imdb_id": "tt4814290",
+    "budget": 5069632.0,
+    "revenue": 4817642.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a365c6"
+    },
+    "imdb_id": "tt0963794",
+    "budget": 8000000.0,
+    "revenue": 22818256.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37364"
+    },
+    "imdb_id": "tt0399901",
+    "budget": 3000000.0,
+    "revenue": 6804016.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38bed"
+    },
+    "imdb_id": "tt27834531",
+    "budget": 3000000.0,
+    "revenue": 480563.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a372a0"
+    },
+    "imdb_id": "tt1489167",
+    "budget": 31192.0,
+    "revenue": 10000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36932"
+    },
+    "imdb_id": "tt0899128",
+    "budget": 10000000.0,
+    "revenue": 1415804.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a389d9"
+    },
+    "imdb_id": "tt6910612",
+    "budget": 3000.0,
+    "revenue": 10000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38715"
+    },
+    "imdb_id": "tt10370042",
+    "budget": 20000000.0,
+    "revenue": 318989.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3820c"
+    },
+    "imdb_id": "tt0104816",
+    "budget": 3000000.0,
+    "revenue": 9424634.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37f81"
+    },
+    "imdb_id": "tt1366338",
+    "budget": 916000.0,
+    "revenue": 6312033.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a384eb"
+    },
+    "imdb_id": "tt8398768",
+    "budget": 6861490.0,
+    "revenue": 2080679.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38842"
+    },
+    "imdb_id": "tt7985704",
+    "budget": 50000000.0,
+    "revenue": 48983306.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35e1d"
+    },
+    "imdb_id": "tt0087089",
+    "budget": 58000000.0,
+    "revenue": 25928721.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35ba4"
+    },
+    "imdb_id": "tt0335345",
+    "budget": 30000000.0,
+    "revenue": 610063468.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3757b"
+    },
+    "imdb_id": "tt1436045",
+    "budget": 6000000.0,
+    "revenue": 17555141.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36671"
+    },
+    "imdb_id": "tt0101669",
+    "budget": 15000000.0,
+    "revenue": 38016380.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a364e6"
+    },
+    "imdb_id": "tt0097499",
+    "budget": 9000000.0,
+    "revenue": 10161211.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a381cd"
+    },
+    "imdb_id": "tt1620680",
+    "budget": 103000000.0,
+    "revenue": 132675864.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37238"
+    },
+    "imdb_id": "tt0049875",
+    "budget": 4000000.0,
+    "revenue": 14400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35b71"
+    },
+    "imdb_id": "tt0115632",
+    "budget": 3300000.0,
+    "revenue": 3022292.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35ddc"
+    },
+    "imdb_id": "tt0051406",
+    "budget": 2450000.0,
+    "revenue": 3150000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36da8"
+    },
+    "imdb_id": "tt0985694",
+    "budget": 10500000.0,
+    "revenue": 45491656.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36e5f"
+    },
+    "imdb_id": "tt0061407",
+    "budget": 4000000.0,
+    "revenue": 8000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35cfa"
+    },
+    "imdb_id": "tt0320661",
+    "budget": 130000000.0,
+    "revenue": 218366336.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3618e"
+    },
+    "imdb_id": "tt0399327",
+    "budget": 33000000.0,
+    "revenue": 13485145.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37afa"
+    },
+    "imdb_id": "tt1605717",
+    "budget": 1000000.0,
+    "revenue": 1897363.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38707"
+    },
+    "imdb_id": "tt8130514",
+    "budget": 3500.0,
+    "revenue": 10000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37062"
+    },
+    "imdb_id": "tt0460611",
+    "budget": 6500000.0,
+    "revenue": 1325092.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37c83"
+    },
+    "imdb_id": "tt3203616",
+    "budget": 10000000.0,
+    "revenue": 6500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35db0"
+    },
+    "imdb_id": "tt0037008",
+    "budget": 1020000.0,
+    "revenue": 2000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a388f6"
+    },
+    "imdb_id": "tt14402146",
+    "budget": 13500000.0,
+    "revenue": 11395604.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a381d2"
+    },
+    "imdb_id": "tt2720826",
+    "budget": 31000000.0,
+    "revenue": 7220490.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37b8a"
+    },
+    "imdb_id": "tt1823664",
+    "budget": 65000000.0,
+    "revenue": 136853506.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36320"
+    },
+    "imdb_id": "tt0089421",
+    "budget": 12500000.0,
+    "revenue": 15057465.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3645c"
+    },
+    "imdb_id": "tt0108101",
+    "budget": 22000000.0,
+    "revenue": 25842000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35bef"
+    },
+    "imdb_id": "tt0107822",
+    "budget": 7000000.0,
+    "revenue": 40247071.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a363e2"
+    },
+    "imdb_id": "tt0158811",
+    "budget": 24000000.0,
+    "revenue": 22323612.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3824f"
+    },
+    "imdb_id": "tt5816374",
+    "budget": 10000000.0,
+    "revenue": 248370.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36271"
+    },
+    "imdb_id": "tt0070047",
+    "budget": 11000000.0,
+    "revenue": 430872776.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35f52"
+    },
+    "imdb_id": "tt0414055",
+    "budget": 55000000.0,
+    "revenue": 74237563.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a387f1"
+    },
+    "imdb_id": "tt12299608",
+    "budget": 118000000.0,
+    "revenue": 133542263.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38b17"
+    },
+    "imdb_id": "tt17351870",
+    "budget": 1.0,
+    "revenue": 3608.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3894c"
+    },
+    "imdb_id": "tt11687104",
+    "budget": 4000000.0,
+    "revenue": 121067.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38d4b"
+    },
+    "imdb_id": "tt33888380",
+    "budget": 1200000.0,
+    "revenue": 3400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36eee"
+    },
+    "imdb_id": "tt0085764",
+    "budget": 300000.0,
+    "revenue": 3952448.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37818"
+    },
+    "imdb_id": "tt1770734",
+    "budget": 6300000.0,
+    "revenue": 1777709.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37494"
+    },
+    "imdb_id": "tt0810922",
+    "budget": 19000000.0,
+    "revenue": 6900000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a377c3"
+    },
+    "imdb_id": "tt1446192",
+    "budget": 145000000.0,
+    "revenue": 306941670.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a366e0"
+    },
+    "imdb_id": "tt0084649",
+    "budget": 7000000.0,
+    "revenue": 14665733.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3715d"
+    },
+    "imdb_id": "tt0120382",
+    "budget": 60000000.0,
+    "revenue": 264118712.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3892d"
+    },
+    "imdb_id": "tt11198810",
+    "budget": 32000000.0,
+    "revenue": 13900000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a383f5"
+    },
+    "imdb_id": "tt0405775",
+    "budget": 55000.0,
+    "revenue": 105000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37ae8"
+    },
+    "imdb_id": "tt2981714",
+    "budget": 511180.0,
+    "revenue": 702873.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38bbd"
+    },
+    "imdb_id": "tt19838566",
+    "budget": 1000000.0,
+    "revenue": 14329678.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a373a2"
+    },
+    "imdb_id": "tt1289449",
+    "budget": 2000000.0,
+    "revenue": 2149113.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38901"
+    },
+    "imdb_id": "tt11703710",
+    "budget": 40000000.0,
+    "revenue": 92651384.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37807"
+    },
+    "imdb_id": "tt0029995",
+    "budget": 1012000.0,
+    "revenue": 2598000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36755"
+    },
+    "imdb_id": "tt0080487",
+    "budget": 6000000.0,
+    "revenue": 39846344.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3886e"
+    },
+    "imdb_id": "tt14039582",
+    "budget": 1300000.0,
+    "revenue": 15356046.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3738d"
+    },
+    "imdb_id": "tt0119080",
+    "budget": 6000000.0,
+    "revenue": 14842388.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36c3e"
+    },
+    "imdb_id": "tt0156323",
+    "budget": 10000000.0,
+    "revenue": 7201701.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a371de"
+    },
+    "imdb_id": "tt0078444",
+    "budget": 2515000.0,
+    "revenue": 24000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38dcb"
+    },
+    "imdb_id": "tt31261333",
+    "budget": 566000.0,
+    "revenue": 115952.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37d99"
+    },
+    "imdb_id": "tt2495104",
+    "budget": 1300000.0,
+    "revenue": 15000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38882"
+    },
+    "imdb_id": "tt13453006",
+    "budget": 1100000.0,
+    "revenue": 2200000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a361f3"
+    },
+    "imdb_id": "tt0390521",
+    "budget": 65000.0,
+    "revenue": 28575078.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a367da"
+    },
+    "imdb_id": "tt0098320",
+    "budget": 5000000.0,
+    "revenue": 16554699.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36227"
+    },
+    "imdb_id": "tt0083798",
+    "budget": 9000000.0,
+    "revenue": 18196170.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37616"
+    },
+    "imdb_id": "tt1764234",
+    "budget": 15000000.0,
+    "revenue": 37930465.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36a62"
+    },
+    "imdb_id": "tt0265307",
+    "budget": 6500000.0,
+    "revenue": 2006391.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a383e7"
+    },
+    "imdb_id": "tt1667354",
+    "budget": 7800000.0,
+    "revenue": 659535.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a373d4"
+    },
+    "imdb_id": "tt0914382",
+    "budget": 2500.0,
+    "revenue": 15425.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38df3"
+    },
+    "imdb_id": "tt14787884",
+    "budget": 28500.0,
+    "revenue": 35000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36207"
+    },
+    "imdb_id": "tt0100029",
+    "budget": 6000000.0,
+    "revenue": 24271196.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37760"
+    },
+    "imdb_id": "tt0924317",
+    "budget": 4550000.0,
+    "revenue": 10000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3810d"
+    },
+    "imdb_id": "tt4572792",
+    "budget": 10000000.0,
+    "revenue": 4596705.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36595"
+    },
+    "imdb_id": "tt0106307",
+    "budget": 19000000.0,
+    "revenue": 112547.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a361b4"
+    },
+    "imdb_id": "tt0116705",
+    "budget": 60000000.0,
+    "revenue": 129832389.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37435"
+    },
+    "imdb_id": "tt1334512",
+    "budget": 40000000.0,
+    "revenue": 48147945.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36465"
+    },
+    "imdb_id": "tt0112461",
+    "budget": 2000000.0,
+    "revenue": 2381087.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35b54"
+    },
+    "imdb_id": "tt0070679",
+    "budget": 2142000.0,
+    "revenue": 1458000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37617"
+    },
+    "imdb_id": "tt0780504",
+    "budget": 15000000.0,
+    "revenue": 79713640.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38879"
+    },
+    "imdb_id": "tt14642304",
+    "budget": 100000.0,
+    "revenue": 1000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37673"
+    },
+    "imdb_id": "tt1810522",
+    "budget": 500000.0,
+    "revenue": 500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37d9d"
+    },
+    "imdb_id": "tt3498820",
+    "budget": 250000000.0,
+    "revenue": 1155046416.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38599"
+    },
+    "imdb_id": "tt8946378",
+    "budget": 40000000.0,
+    "revenue": 312897920.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3619d"
+    },
+    "imdb_id": "tt0115963",
+    "budget": 15000000.0,
+    "revenue": 24800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3628e"
+    },
+    "imdb_id": "tt0094761",
+    "budget": 10000000.0,
+    "revenue": 8247943.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3673b"
+    },
+    "imdb_id": "tt0144120",
+    "budget": 25000000.0,
+    "revenue": 50688658.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a369e0"
+    },
+    "imdb_id": "tt0286152",
+    "budget": 5000000.0,
+    "revenue": 54028.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35ad2"
+    },
+    "imdb_id": "tt0098621",
+    "budget": 26000000.0,
+    "revenue": 160188546.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35fea"
+    },
+    "imdb_id": "tt0343135",
+    "budget": 42000000.0,
+    "revenue": 178300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36732"
+    },
+    "imdb_id": "tt0087075",
+    "budget": 2000000.0,
+    "revenue": 4389334.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38d48"
+    },
+    "imdb_id": "tt32104007",
+    "budget": 20000000.0,
+    "revenue": 47149250.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38dba"
+    },
+    "imdb_id": "tt35064672",
+    "budget": 15872640.0,
+    "revenue": 12947333.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a377da"
+    },
+    "imdb_id": "tt1582507",
+    "budget": 6900000.0,
+    "revenue": 44287131.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38c5c"
+    },
+    "imdb_id": "tt27852049",
+    "budget": 5882000.0,
+    "revenue": 6705000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a382dc"
+    },
+    "imdb_id": "tt6511932",
+    "budget": 5000000.0,
+    "revenue": 4554416.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36ee1"
+    },
+    "imdb_id": "tt0073260",
+    "budget": 625000.0,
+    "revenue": 4408872.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a375d5"
+    },
+    "imdb_id": "tt0381936",
+    "budget": 700000.0,
+    "revenue": 1600000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36b94"
+    },
+    "imdb_id": "tt0247586",
+    "budget": 1300000.0,
+    "revenue": 12413888.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a389e1"
+    },
+    "imdb_id": "tt0413501",
+    "budget": 55000.0,
+    "revenue": 105000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36335"
+    },
+    "imdb_id": "tt0115798",
+    "budget": 47000000.0,
+    "revenue": 102825796.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35db1"
+    },
+    "imdb_id": "tt0053182",
+    "budget": 7000000.0,
+    "revenue": 3500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a369fc"
+    },
+    "imdb_id": "tt1084950",
+    "budget": 12000000.0,
+    "revenue": 16937968.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3607f"
+    },
+    "imdb_id": "tt0453467",
+    "budget": 75000000.0,
+    "revenue": 180557550.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3758a"
+    },
+    "imdb_id": "tt1291584",
+    "budget": 25000000.0,
+    "revenue": 23300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35b48"
+    },
+    "imdb_id": "tt0138704",
+    "budget": 60000.0,
+    "revenue": 3221152.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a366f5"
+    },
+    "imdb_id": "tt0253867",
+    "budget": 43000000.0,
+    "revenue": 68696770.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36adf"
+    },
+    "imdb_id": "tt0339334",
+    "budget": 20000000.0,
+    "revenue": 19273524.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a365c9"
+    },
+    "imdb_id": "tt0104437",
+    "budget": 40000000.0,
+    "revenue": 58662452.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a362fb"
+    },
+    "imdb_id": "tt0403508",
+    "budget": 25000000.0,
+    "revenue": 39053061.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36567"
+    },
+    "imdb_id": "tt0241760",
+    "budget": 13000000.0,
+    "revenue": 31200000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36d07"
+    },
+    "imdb_id": "tt0088967",
+    "budget": 3000000.0,
+    "revenue": 5101.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38607"
+    },
+    "imdb_id": "tt8049994",
+    "budget": 6400000.0,
+    "revenue": 4093345.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35c3d"
+    },
+    "imdb_id": "tt0265086",
+    "budget": 92000000.0,
+    "revenue": 172989651.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35a6b"
+    },
+    "imdb_id": "tt0185125",
+    "budget": 5000000.0,
+    "revenue": 67958231.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3680b"
+    },
+    "imdb_id": "tt0800308",
+    "budget": 20000000.0,
+    "revenue": 20211394.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3760b"
+    },
+    "imdb_id": "tt1204342",
+    "budget": 45000000.0,
+    "revenue": 165184237.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3615c"
+    },
+    "imdb_id": "tt0398712",
+    "budget": 30000000.0,
+    "revenue": 35294470.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35b6d"
+    },
+    "imdb_id": "tt0129387",
+    "budget": 23000000.0,
+    "revenue": 369900000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3693e"
+    },
+    "imdb_id": "tt0087464",
+    "budget": 10000000.0,
+    "revenue": 2773433.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36b45"
+    },
+    "imdb_id": "tt0086192",
+    "budget": 700000.0,
+    "revenue": 13168027.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38566"
+    },
+    "imdb_id": "tt3920820",
+    "budget": 10000000.0,
+    "revenue": 4300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36584"
+    },
+    "imdb_id": "tt0272207",
+    "budget": 6500000.0,
+    "revenue": 12633747.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36e37"
+    },
+    "imdb_id": "tt1331064",
+    "budget": 1000000.0,
+    "revenue": 1296971.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38019"
+    },
+    "imdb_id": "tt4871022",
+    "budget": 2800000.0,
+    "revenue": 964206.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36d7d"
+    },
+    "imdb_id": "tt0947810",
+    "budget": 100000000.0,
+    "revenue": 94882889.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37a45"
+    },
+    "imdb_id": "tt1821682",
+    "budget": 567000.0,
+    "revenue": 2930000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35d5e"
+    },
+    "imdb_id": "tt0800080",
+    "budget": 150000000.0,
+    "revenue": 264770996.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37680"
+    },
+    "imdb_id": "tt0368400",
+    "budget": 500000.0,
+    "revenue": 500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a377e8"
+    },
+    "imdb_id": "tt1772341",
+    "budget": 165000000.0,
+    "revenue": 471222889.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37d43"
+    },
+    "imdb_id": "tt3065204",
+    "budget": 40000000.0,
+    "revenue": 322819915.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38edd"
+    },
+    "imdb_id": "tt43751634",
+    "budget": 250.0,
+    "revenue": 250.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38d2a"
+    },
+    "imdb_id": "tt32357218",
+    "budget": 50000000.0,
+    "revenue": 53933639.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36b1f"
+    },
+    "imdb_id": "tt0038057",
+    "budget": 1202000.0,
+    "revenue": 2948500.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38a4c"
+    },
+    "imdb_id": "tt10160976",
+    "budget": 38500000.0,
+    "revenue": 269670590.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36e5d"
+    },
+    "imdb_id": "tt0062863",
+    "budget": 2000000.0,
+    "revenue": 1500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3802d"
+    },
+    "imdb_id": "tt3507794",
+    "budget": 2500000.0,
+    "revenue": 4000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a382f8"
+    },
+    "imdb_id": "tt6205872",
+    "budget": 7000000.0,
+    "revenue": 2900000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38952"
+    },
+    "imdb_id": "tt4960748",
+    "budget": 33000000.0,
+    "revenue": 11498884.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37854"
+    },
+    "imdb_id": "tt0039806",
+    "budget": 2349000.0,
+    "revenue": 4689000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37609"
+    },
+    "imdb_id": "tt0907119",
+    "budget": 2500000.0,
+    "revenue": 4684165.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36235"
+    },
+    "imdb_id": "tt0118966",
+    "budget": 50000000.0,
+    "revenue": 13800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36443"
+    },
+    "imdb_id": "tt0101640",
+    "budget": 1000000.0,
+    "revenue": 16600000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36ddf"
+    },
+    "imdb_id": "tt0978762",
+    "budget": 8240000.0,
+    "revenue": 1740429.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a371d4"
+    },
+    "imdb_id": "tt0120856",
+    "budget": 20000000.0,
+    "revenue": 2172941.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a366b5"
+    },
+    "imdb_id": "tt0043949",
+    "budget": 7623000.0,
+    "revenue": 21037000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36372"
+    },
+    "imdb_id": "tt0091738",
+    "budget": 18000000.0,
+    "revenue": 41382841.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35e8c"
+    },
+    "imdb_id": "tt0185937",
+    "budget": 60000.0,
+    "revenue": 248639099.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a374d6"
+    },
+    "imdb_id": "tt1124396",
+    "budget": 3000000.0,
+    "revenue": 9713500.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35cf6"
+    },
+    "imdb_id": "tt0443543",
+    "budget": 16500000.0,
+    "revenue": 87892388.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3894b"
+    },
+    "imdb_id": "tt0491911",
+    "budget": 55000.0,
+    "revenue": 105000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36ebd"
+    },
+    "imdb_id": "tt0118863",
+    "budget": 8000000.0,
+    "revenue": 1800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37c20"
+    },
+    "imdb_id": "tt0105344",
+    "budget": 545000.0,
+    "revenue": 9000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35b5a"
+    },
+    "imdb_id": "tt0097626",
+    "budget": 20000000.0,
+    "revenue": 7237794.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35f07"
+    },
+    "imdb_id": "tt0335119",
+    "budget": 10500000.0,
+    "revenue": 33030115.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35e01"
+    },
+    "imdb_id": "tt0373883",
+    "budget": 15000000.0,
+    "revenue": 80460948.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36400"
+    },
+    "imdb_id": "tt0457572",
+    "budget": 8000000.0,
+    "revenue": 426224.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37a98"
+    },
+    "imdb_id": "tt0021223",
+    "budget": 337000.0,
+    "revenue": 1211000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37461"
+    },
+    "imdb_id": "tt1486185",
+    "budget": 42000000.0,
+    "revenue": 89162162.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a375c1"
+    },
+    "imdb_id": "tt0040367",
+    "budget": 1500000.0,
+    "revenue": 5000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38737"
+    },
+    "imdb_id": "tt6902332",
+    "budget": 23000000.0,
+    "revenue": 23076711.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37f56"
+    },
+    "imdb_id": "tt4178092",
+    "budget": 5000000.0,
+    "revenue": 58980521.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38c37"
+    },
+    "imdb_id": "tt33046197",
+    "budget": 78500000.0,
+    "revenue": 89000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38a48"
+    },
+    "imdb_id": "tt19783656",
+    "budget": 60000.0,
+    "revenue": 100000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a361a9"
+    },
+    "imdb_id": "tt0300532",
+    "budget": 25000000.0,
+    "revenue": 51842679.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a364ef"
+    },
+    "imdb_id": "tt0319343",
+    "budget": 32000000.0,
+    "revenue": 228500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38677"
+    },
+    "imdb_id": "tt8550054",
+    "budget": 1800000.0,
+    "revenue": 393824.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a379d7"
+    },
+    "imdb_id": "tt0040438",
+    "budget": 1946000.0,
+    "revenue": 2312000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36c1e"
+    },
+    "imdb_id": "tt0072895",
+    "budget": 120000.0,
+    "revenue": 12000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3870c"
+    },
+    "imdb_id": "tt9285882",
+    "budget": 1600000.0,
+    "revenue": 5750000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36aab"
+    },
+    "imdb_id": "tt0780503",
+    "budget": 18900000.0,
+    "revenue": 27308865.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36339"
+    },
+    "imdb_id": "tt0456554",
+    "budget": 5000000.0,
+    "revenue": 6538177.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38c1c"
+    },
+    "imdb_id": "tt30851137",
+    "budget": 80000000.0,
+    "revenue": 23944025.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35af0"
+    },
+    "imdb_id": "tt0181852",
+    "budget": 200000000.0,
+    "revenue": 435000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a361cf"
+    },
+    "imdb_id": "tt0368909",
+    "budget": 1100000.0,
+    "revenue": 20112926.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37822"
+    },
+    "imdb_id": "tt1659337",
+    "budget": 13000000.0,
+    "revenue": 33384127.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36a21"
+    },
+    "imdb_id": "tt0086998",
+    "budget": 1200000.0,
+    "revenue": 38682707.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a379e7"
+    },
+    "imdb_id": "tt1951265",
+    "budget": 125000000.0,
+    "revenue": 755356711.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3757a"
+    },
+    "imdb_id": "tt0430397",
+    "budget": 350000.0,
+    "revenue": 586575.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35e12"
+    },
+    "imdb_id": "tt0119488",
+    "budget": 35000000.0,
+    "revenue": 126216940.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36e25"
+    },
+    "imdb_id": "tt1303833",
+    "budget": 7000000.0,
+    "revenue": 15200000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3684b"
+    },
+    "imdb_id": "tt0409459",
+    "budget": 130000000.0,
+    "revenue": 185258983.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35c34"
+    },
+    "imdb_id": "tt0212712",
+    "budget": 12000000.0,
+    "revenue": 20205757.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37d29"
+    },
+    "imdb_id": "tt1810683",
+    "budget": 20000000.0,
+    "revenue": 6500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a389a3"
+    },
+    "imdb_id": "tt15465610",
+    "budget": 99000.0,
+    "revenue": 99999.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38ca8"
+    },
+    "imdb_id": "tt30829309",
+    "budget": 60000000.0,
+    "revenue": 466862668.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36c13"
+    },
+    "imdb_id": "tt0478566",
+    "budget": 7508646.0,
+    "revenue": 10890811.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a387de"
+    },
+    "imdb_id": "tt9389998",
+    "budget": 17200000.0,
+    "revenue": 45800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3894a"
+    },
+    "imdb_id": "tt14976386",
+    "budget": 4.0,
+    "revenue": 1.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a369ff"
+    },
+    "imdb_id": "tt0157472",
+    "budget": 26000000.0,
+    "revenue": 38793283.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35a9c"
+    },
+    "imdb_id": "tt0102975",
+    "budget": 27000000.0,
+    "revenue": 96888996.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a376cb"
+    },
+    "imdb_id": "tt0415003",
+    "budget": 1300000.0,
+    "revenue": 2900000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37f7d"
+    },
+    "imdb_id": "tt1677720",
+    "budget": 175000000.0,
+    "revenue": 607274134.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a360ff"
+    },
+    "imdb_id": "tt0112857",
+    "budget": 27000000.0,
+    "revenue": 16140822.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a377cc"
+    },
+    "imdb_id": "tt2006109",
+    "budget": 2850000.0,
+    "revenue": 580000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3634d"
+    },
+    "imdb_id": "tt0097815",
+    "budget": 11000000.0,
+    "revenue": 75000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37d52"
+    },
+    "imdb_id": "tt3433074",
+    "budget": 5900000.0,
+    "revenue": 23000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3623f"
+    },
+    "imdb_id": "tt0305357",
+    "budget": 120000000.0,
+    "revenue": 259175788.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37bc9"
+    },
+    "imdb_id": "tt1390411",
+    "budget": 100000000.0,
+    "revenue": 93900000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38ee2"
+    },
+    "imdb_id": "tt12675920",
+    "budget": 100.0,
+    "revenue": 200.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37c25"
+    },
+    "imdb_id": "tt0095036",
+    "budget": 8000000.0,
+    "revenue": 156188.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36f79"
+    },
+    "imdb_id": "tt0068282",
+    "budget": 200000.0,
+    "revenue": 1000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36486"
+    },
+    "imdb_id": "tt0118158",
+    "budget": 38000000.0,
+    "revenue": 10300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a375e6"
+    },
+    "imdb_id": "tt1598822",
+    "budget": 56000000.0,
+    "revenue": 142044638.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38c96"
+    },
+    "imdb_id": "tt30780739",
+    "budget": 1000.0,
+    "revenue": 1200.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3620b"
+    },
+    "imdb_id": "tt0118604",
+    "budget": 22000000.0,
+    "revenue": 26570463.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3743b"
+    },
+    "imdb_id": "tt1448755",
+    "budget": 66000000.0,
+    "revenue": 57777106.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a361b2"
+    },
+    "imdb_id": "tt0070735",
+    "budget": 5500000.0,
+    "revenue": 159616327.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a363cf"
+    },
+    "imdb_id": "tt0805570",
+    "budget": 15000000.0,
+    "revenue": 3533227.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37729"
+    },
+    "imdb_id": "tt1863160",
+    "budget": 436500.0,
+    "revenue": 33144.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35ae5"
+    },
+    "imdb_id": "tt0114558",
+    "budget": 42000000.0,
+    "revenue": 17000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36aa6"
+    },
+    "imdb_id": "tt0206013",
+    "budget": 15270000.0,
+    "revenue": 11910000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3853c"
+    },
+    "imdb_id": "tt2850386",
+    "budget": 65000000.0,
+    "revenue": 215905815.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a372f4"
+    },
+    "imdb_id": "tt0033729",
+    "budget": 800000.0,
+    "revenue": 4800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3767c"
+    },
+    "imdb_id": "tt0984202",
+    "budget": 500000.0,
+    "revenue": 500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38df2"
+    },
+    "imdb_id": "tt37304295",
+    "budget": 11700000.0,
+    "revenue": 6756618.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a384f6"
+    },
+    "imdb_id": "tt12519030",
+    "budget": 3896000.0,
+    "revenue": 508000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35d06"
+    },
+    "imdb_id": "tt0421994",
+    "budget": 1000000.0,
+    "revenue": 2500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3846f"
+    },
+    "imdb_id": "tt0336855",
+    "budget": 460.0,
+    "revenue": 960.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a376e1"
+    },
+    "imdb_id": "tt1808454",
+    "budget": 1400000.0,
+    "revenue": 4878284.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3897d"
+    },
+    "imdb_id": "tt15387654",
+    "budget": 10850.0,
+    "revenue": 47467.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37ab9"
+    },
+    "imdb_id": "tt2201548",
+    "budget": 100000.0,
+    "revenue": 8348.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3837f"
+    },
+    "imdb_id": "tt15164444",
+    "budget": 113000.0,
+    "revenue": 7056000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38ba9"
+    },
+    "imdb_id": "tt31392609",
+    "budget": 1000000.0,
+    "revenue": 73800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36d3e"
+    },
+    "imdb_id": "tt0418460",
+    "budget": 3500000.0,
+    "revenue": 9250000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a364e5"
+    },
+    "imdb_id": "tt0118589",
+    "budget": 22000000.0,
+    "revenue": 5271666.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35ecd"
+    },
+    "imdb_id": "tt0097044",
+    "budget": 16000000.0,
+    "revenue": 16300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a373d6"
+    },
+    "imdb_id": "tt0120722",
+    "budget": 12000000.0,
+    "revenue": 12902790.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3611b"
+    },
+    "imdb_id": "tt0116514",
+    "budget": 4000000.0,
+    "revenue": 16675000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37230"
+    },
+    "imdb_id": "tt0051878",
+    "budget": 1600000.0,
+    "revenue": 3500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36a8e"
+    },
+    "imdb_id": "tt0279111",
+    "budget": 56000000.0,
+    "revenue": 12923936.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36aa0"
+    },
+    "imdb_id": "tt0161100",
+    "budget": 6000000.0,
+    "revenue": 25059640.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3716f"
+    },
+    "imdb_id": "tt1334470",
+    "budget": 4200000.0,
+    "revenue": 4000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35fc9"
+    },
+    "imdb_id": "tt0080453",
+    "budget": 4500000.0,
+    "revenue": 58853106.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38152"
+    },
+    "imdb_id": "tt5662932",
+    "budget": 521873.0,
+    "revenue": 1013926.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a388a4"
+    },
+    "imdb_id": "tt13841850",
+    "budget": 6500000.0,
+    "revenue": 11152071.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37678"
+    },
+    "imdb_id": "tt2386342",
+    "budget": 500000.0,
+    "revenue": 500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a383af"
+    },
+    "imdb_id": "tt7159382",
+    "budget": 2100000.0,
+    "revenue": 7000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36bce"
+    },
+    "imdb_id": "tt0116320",
+    "budget": 25000000.0,
+    "revenue": 17193231.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38037"
+    },
+    "imdb_id": "tt2568862",
+    "budget": 25000000.0,
+    "revenue": 84618541.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37c7c"
+    },
+    "imdb_id": "tt0431091",
+    "budget": 50000.0,
+    "revenue": 3917.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38367"
+    },
+    "imdb_id": "tt6053438",
+    "budget": 3500000.0,
+    "revenue": 3988612.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3732d"
+    },
+    "imdb_id": "tt0028207",
+    "budget": 875000.0,
+    "revenue": 3515000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36b61"
+    },
+    "imdb_id": "tt0063121",
+    "budget": 8000000.0,
+    "revenue": 4600000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35a75"
+    },
+    "imdb_id": "tt0100405",
+    "budget": 14000000.0,
+    "revenue": 463406268.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3827d"
+    },
+    "imdb_id": "tt5475734",
+    "budget": 3694425.0,
+    "revenue": 7694425.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a371ee"
+    },
+    "imdb_id": "tt0071772",
+    "budget": 160000.0,
+    "revenue": 4000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36bfc"
+    },
+    "imdb_id": "tt0092974",
+    "budget": 3000000.0,
+    "revenue": 23509382.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36693"
+    },
+    "imdb_id": "tt0122718",
+    "budget": 40000000.0,
+    "revenue": 54682547.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a362d5"
+    },
+    "imdb_id": "tt0450345",
+    "budget": 40000000.0,
+    "revenue": 38805380.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36744"
+    },
+    "imdb_id": "tt0087032",
+    "budget": 20000000.0,
+    "revenue": 56278073.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37535"
+    },
+    "imdb_id": "tt0459759",
+    "budget": 6000000.0,
+    "revenue": 11171900.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36c66"
+    },
+    "imdb_id": "tt1022603",
+    "budget": 7500000.0,
+    "revenue": 60781545.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37703"
+    },
+    "imdb_id": "tt1545106",
+    "budget": 16000000.0,
+    "revenue": 92748.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37a91"
+    },
+    "imdb_id": "tt2024506",
+    "budget": 2000000.0,
+    "revenue": 61669.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3790c"
+    },
+    "imdb_id": "tt0066826",
+    "budget": 6900000.0,
+    "revenue": 6530000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a365f1"
+    },
+    "imdb_id": "tt0088885",
+    "budget": 2000000.0,
+    "revenue": 34000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a360df"
+    },
+    "imdb_id": "tt0829482",
+    "budget": 20000000.0,
+    "revenue": 170800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a378b1"
+    },
+    "imdb_id": "tt1027820",
+    "budget": 500000.0,
+    "revenue": 98201.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a389f3"
+    },
+    "imdb_id": "tt17490712",
+    "budget": 80000000.0,
+    "revenue": 129570110.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36475"
+    },
+    "imdb_id": "tt0200469",
+    "budget": 5250000.0,
+    "revenue": 10200000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a388a7"
+    },
+    "imdb_id": "tt13818368",
+    "budget": 30000000.0,
+    "revenue": 40500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a380cb"
+    },
+    "imdb_id": "tt5457772",
+    "budget": 7503564.0,
+    "revenue": 19059053.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36625"
+    },
+    "imdb_id": "tt0365885",
+    "budget": 12000000.0,
+    "revenue": 28237488.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38333"
+    },
+    "imdb_id": "tt6820256",
+    "budget": 2000000.0,
+    "revenue": 4100000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37baa"
+    },
+    "imdb_id": "tt2717822",
+    "budget": 70000000.0,
+    "revenue": 17752940.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3746e"
+    },
+    "imdb_id": "tt0093349",
+    "budget": 1000000.0,
+    "revenue": 61821.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a385f6"
+    },
+    "imdb_id": "tt2953050",
+    "budget": 150000000.0,
+    "revenue": 261292688.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37dc4"
+    },
+    "imdb_id": "tt3014284",
+    "budget": 70000000.0,
+    "revenue": 123081555.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35f28"
+    },
+    "imdb_id": "tt0077413",
+    "budget": 7920000.0,
+    "revenue": 14560084.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a386eb"
+    },
+    "imdb_id": "tt10223460",
+    "budget": 23000000.0,
+    "revenue": 44000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a371da"
+    },
+    "imdb_id": "tt1502397",
+    "budget": 90000000.0,
+    "revenue": 426505244.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37647"
+    },
+    "imdb_id": "tt0104109",
+    "budget": 200000.0,
+    "revenue": 300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a375f3"
+    },
+    "imdb_id": "tt1810618",
+    "budget": 283096.0,
+    "revenue": 1029455.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38260"
+    },
+    "imdb_id": "tt5892746",
+    "budget": 1500000.0,
+    "revenue": 7800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36ecf"
+    },
+    "imdb_id": "tt0074896",
+    "budget": 10000000.0,
+    "revenue": 15000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35ecf"
+    },
+    "imdb_id": "tt0099612",
+    "budget": 11500000.0,
+    "revenue": 334748.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38390"
+    },
+    "imdb_id": "tt6921996",
+    "budget": 25000000.0,
+    "revenue": 158972570.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38645"
+    },
+    "imdb_id": "tt7200946",
+    "budget": 2800000.0,
+    "revenue": 1200582.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3687f"
+    },
+    "imdb_id": "tt0388473",
+    "budget": 2400000.0,
+    "revenue": 607735.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38ccd"
+    },
+    "imdb_id": "tt14827150",
+    "budget": 30000.0,
+    "revenue": 273650.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36b37"
+    },
+    "imdb_id": "tt0473709",
+    "budget": 2000000.0,
+    "revenue": 265198.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36908"
+    },
+    "imdb_id": "tt0278295",
+    "budget": 14000000.0,
+    "revenue": 25482931.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3746c"
+    },
+    "imdb_id": "tt0054270",
+    "budget": 65000.0,
+    "revenue": 16366.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3618a"
+    },
+    "imdb_id": "tt0113820",
+    "budget": 15000000.0,
+    "revenue": 66433194.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38b99"
+    },
+    "imdb_id": "tt15760624",
+    "budget": 180000.0,
+    "revenue": 600000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38b8e"
+    },
+    "imdb_id": "tt13848804",
+    "budget": 6000000.0,
+    "revenue": 7778330.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36c89"
+    },
+    "imdb_id": "tt0098188",
+    "budget": 16000000.0,
+    "revenue": 9015164.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36cd3"
+    },
+    "imdb_id": "tt0081433",
+    "budget": 4700000.0,
+    "revenue": 4226370.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35f3f"
+    },
+    "imdb_id": "tt0358135",
+    "budget": 50000000.0,
+    "revenue": 170128460.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36351"
+    },
+    "imdb_id": "tt0357277",
+    "budget": 43000000.0,
+    "revenue": 56681566.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37a66"
+    },
+    "imdb_id": "tt1305797",
+    "budget": 26400000.0,
+    "revenue": 62000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36da6"
+    },
+    "imdb_id": "tt0236388",
+    "budget": 13000000.0,
+    "revenue": 38251106.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36288"
+    },
+    "imdb_id": "tt0117887",
+    "budget": 26000000.0,
+    "revenue": 34585416.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a361c3"
+    },
+    "imdb_id": "tt0107756",
+    "budget": 4000000.0,
+    "revenue": 5377643.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36aee"
+    },
+    "imdb_id": "tt0081283",
+    "budget": 6000000.0,
+    "revenue": 54766923.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35f9c"
+    },
+    "imdb_id": "tt0074798",
+    "budget": 900000.0,
+    "revenue": 5400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35bae"
+    },
+    "imdb_id": "tt0087553",
+    "budget": 14400000.0,
+    "revenue": 34700291.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35c4c"
+    },
+    "imdb_id": "tt0063442",
+    "budget": 5800000.0,
+    "revenue": 32589624.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37c7f"
+    },
+    "imdb_id": "tt2955316",
+    "budget": 3000000.0,
+    "revenue": 78768613.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37c79"
+    },
+    "imdb_id": "tt0867145",
+    "budget": 235000.0,
+    "revenue": 2108000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37995"
+    },
+    "imdb_id": "tt2278388",
+    "budget": 30000000.0,
+    "revenue": 174600318.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3788c"
+    },
+    "imdb_id": "tt1709654",
+    "budget": 5000000.0,
+    "revenue": 625.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38e2f"
+    },
+    "imdb_id": "tt0443704",
+    "budget": 1500000.0,
+    "revenue": 500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35ca1"
+    },
+    "imdb_id": "tt0139809",
+    "budget": 16000000.0,
+    "revenue": 18564088.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3826a"
+    },
+    "imdb_id": "tt6306064",
+    "budget": 35000000.0,
+    "revenue": 59945012.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a387b4"
+    },
+    "imdb_id": "tt11762114",
+    "budget": 36000000.0,
+    "revenue": 104970953.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3740d"
+    },
+    "imdb_id": "tt0097050",
+    "budget": 7520000.0,
+    "revenue": 13299749.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a369cd"
+    },
+    "imdb_id": "tt0053318",
+    "budget": 3000000.0,
+    "revenue": 9000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a360cd"
+    },
+    "imdb_id": "tt0496634",
+    "budget": 8500000.0,
+    "revenue": 784522.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36489"
+    },
+    "imdb_id": "tt0105104",
+    "budget": 15000000.0,
+    "revenue": 44065653.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3779e"
+    },
+    "imdb_id": "tt1334104",
+    "budget": 1200000.0,
+    "revenue": 2100000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3635e"
+    },
+    "imdb_id": "tt0790604",
+    "budget": 51000000.0,
+    "revenue": 47231070.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36791"
+    },
+    "imdb_id": "tt0077663",
+    "budget": 15000000.0,
+    "revenue": 98800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35b7b"
+    },
+    "imdb_id": "tt0120616",
+    "budget": 80000000.0,
+    "revenue": 415885488.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37d28"
+    },
+    "imdb_id": "tt3450650",
+    "budget": 38000000.0,
+    "revenue": 107597242.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a377f5"
+    },
+    "imdb_id": "tt0045737",
+    "budget": 1520000.0,
+    "revenue": 3158000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36fa5"
+    },
+    "imdb_id": "tt0059418",
+    "budget": 3800000.0,
+    "revenue": 14873.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a387ab"
+    },
+    "imdb_id": "tt0470411",
+    "budget": 55000.0,
+    "revenue": 100000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a368aa"
+    },
+    "imdb_id": "tt0112887",
+    "budget": 800000.0,
+    "revenue": 284785.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3799a"
+    },
+    "imdb_id": "tt2332563",
+    "budget": 3500000.0,
+    "revenue": 2900000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38962"
+    },
+    "imdb_id": "tt15255876",
+    "budget": 2000000.0,
+    "revenue": 2157673.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37fe9"
+    },
+    "imdb_id": "tt4731136",
+    "budget": 40000000.0,
+    "revenue": 26620002.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a383d7"
+    },
+    "imdb_id": "tt0471013",
+    "budget": 15.0,
+    "revenue": 7.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38cb6"
+    },
+    "imdb_id": "tt33318732",
+    "budget": 26289250.0,
+    "revenue": 85115348.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37f75"
+    },
+    "imdb_id": "tt4052882",
+    "budget": 17000000.0,
+    "revenue": 119100758.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a387a9"
+    },
+    "imdb_id": "tt11506284",
+    "budget": 4000000.0,
+    "revenue": 14871307.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35e7e"
+    },
+    "imdb_id": "tt0111255",
+    "budget": 45000000.0,
+    "revenue": 170362582.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a376c8"
+    },
+    "imdb_id": "tt0067491",
+    "budget": 900000.0,
+    "revenue": 1400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36fc8"
+    },
+    "imdb_id": "tt1156173",
+    "budget": 13000000.0,
+    "revenue": 5701481.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3690c"
+    },
+    "imdb_id": "tt0109287",
+    "budget": 13000000.0,
+    "revenue": 30600000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3626a"
+    },
+    "imdb_id": "tt0091209",
+    "budget": 6000000.0,
+    "revenue": 5844868.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38973"
+    },
+    "imdb_id": "tt15398776",
+    "budget": 100000000.0,
+    "revenue": 952000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36764"
+    },
+    "imdb_id": "tt0245562",
+    "budget": 115000000.0,
+    "revenue": 77600000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3667c"
+    },
+    "imdb_id": "tt0078723",
+    "budget": 35000000.0,
+    "revenue": 94900000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35d2c"
+    },
+    "imdb_id": "tt0119528",
+    "budget": 45000000.0,
+    "revenue": 302710615.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37eaa"
+    },
+    "imdb_id": "tt2155405",
+    "budget": 300000.0,
+    "revenue": 17888.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36c83"
+    },
+    "imdb_id": "tt0041098",
+    "budget": 500000.0,
+    "revenue": 1500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35b5e"
+    },
+    "imdb_id": "tt0125439",
+    "budget": 42000000.0,
+    "revenue": 363889678.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36827"
+    },
+    "imdb_id": "tt0858479",
+    "budget": 7000000.0,
+    "revenue": 10569964.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35c8a"
+    },
+    "imdb_id": "tt0120102",
+    "budget": 70000000.0,
+    "revenue": 131457682.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3847e"
+    },
+    "imdb_id": "tt10467314",
+    "budget": 450.0,
+    "revenue": 34.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37aab"
+    },
+    "imdb_id": "tt3729920",
+    "budget": 3000000.0,
+    "revenue": 1448076.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37960"
+    },
+    "imdb_id": "tt1866249",
+    "budget": 1000000.0,
+    "revenue": 9138338.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38081"
+    },
+    "imdb_id": "tt5112966",
+    "budget": 1211360.0,
+    "revenue": 3129507.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a374c8"
+    },
+    "imdb_id": "tt0029675",
+    "budget": 1070000.0,
+    "revenue": 1050000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38655"
+    },
+    "imdb_id": "tt14536120",
+    "budget": 15000000.0,
+    "revenue": 28013812.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37600"
+    },
+    "imdb_id": "tt1830459",
+    "budget": 1000000.0,
+    "revenue": 50431.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36374"
+    },
+    "imdb_id": "tt0091187",
+    "budget": 15000000.0,
+    "revenue": 42700000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a370cf"
+    },
+    "imdb_id": "tt0102395",
+    "budget": 13000000.0,
+    "revenue": 3800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38d96"
+    },
+    "imdb_id": "tt33887355",
+    "budget": 240000.0,
+    "revenue": 360000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38237"
+    },
+    "imdb_id": "tt6189022",
+    "budget": 40000000.0,
+    "revenue": 146661977.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3742d"
+    },
+    "imdb_id": "tt0113965",
+    "budget": 6400000.0,
+    "revenue": 6858261.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37c55"
+    },
+    "imdb_id": "tt1976009",
+    "budget": 40000000.0,
+    "revenue": 34200000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38c9f"
+    },
+    "imdb_id": "tt28650488",
+    "budget": 110000000.0,
+    "revenue": 1012203331.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37ad5"
+    },
+    "imdb_id": "tt1247690",
+    "budget": 30000000.0,
+    "revenue": 5092129.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37735"
+    },
+    "imdb_id": "tt0790724",
+    "budget": 60000000.0,
+    "revenue": 218300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37d44"
+    },
+    "imdb_id": "tt1292566",
+    "budget": 38000000.0,
+    "revenue": 112343513.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3629a"
+    },
+    "imdb_id": "tt0116483",
+    "budget": 12000000.0,
+    "revenue": 41422354.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3843f"
+    },
+    "imdb_id": "tt3563080",
+    "budget": 543000.0,
+    "revenue": 181000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3817f"
+    },
+    "imdb_id": "tt5592248",
+    "budget": 10500000.0,
+    "revenue": 27869129.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36f9d"
+    },
+    "imdb_id": "tt1134854",
+    "budget": 4000000.0,
+    "revenue": 386078.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38999"
+    },
+    "imdb_id": "tt14534796",
+    "budget": 14000000.0,
+    "revenue": 6667598.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36010"
+    },
+    "imdb_id": "tt0109951",
+    "budget": 20000000.0,
+    "revenue": 27058304.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a385b8"
+    },
+    "imdb_id": "tt9100054",
+    "budget": 5000000.0,
+    "revenue": 703281.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38820"
+    },
+    "imdb_id": "tt12592252",
+    "budget": 2500000.0,
+    "revenue": 1000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37418"
+    },
+    "imdb_id": "tt0090886",
+    "budget": 20000000.0,
+    "revenue": 22905522.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37636"
+    },
+    "imdb_id": "tt0114938",
+    "budget": 30000000.0,
+    "revenue": 2193982.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35fd7"
+    },
+    "imdb_id": "tt0067810",
+    "budget": 150000.0,
+    "revenue": 15200000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37a29"
+    },
+    "imdb_id": "tt2089750",
+    "budget": 4095000.0,
+    "revenue": 14433981.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35aa0"
+    },
+    "imdb_id": "tt0109303",
+    "budget": 28000000.0,
+    "revenue": 30156002.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3798d"
+    },
+    "imdb_id": "tt2653882",
+    "budget": 250000.0,
+    "revenue": 1950000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38a70"
+    },
+    "imdb_id": "tt19623240",
+    "budget": 100000.0,
+    "revenue": 7717044.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38a51"
+    },
+    "imdb_id": "tt19890316",
+    "budget": 3000000.0,
+    "revenue": 3370345.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37e87"
+    },
+    "imdb_id": "tt0439572",
+    "budget": 220000000.0,
+    "revenue": 271333313.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35b3e"
+    },
+    "imdb_id": "tt0154421",
+    "budget": 2500000.0,
+    "revenue": 7200.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36ff9"
+    },
+    "imdb_id": "tt0339034",
+    "budget": 12000000.0,
+    "revenue": 4922166.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a365a5"
+    },
+    "imdb_id": "tt0071230",
+    "budget": 2600000.0,
+    "revenue": 119500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37717"
+    },
+    "imdb_id": "tt1753921",
+    "budget": 100000.0,
+    "revenue": 25000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37f63"
+    },
+    "imdb_id": "tt4806232",
+    "budget": 620000.0,
+    "revenue": 1400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36a69"
+    },
+    "imdb_id": "tt0296574",
+    "budget": 1500000.0,
+    "revenue": 6000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37660"
+    },
+    "imdb_id": "tt1663662",
+    "budget": 180000000.0,
+    "revenue": 411000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a387b6"
+    },
+    "imdb_id": "tt11355320",
+    "budget": 100000.0,
+    "revenue": 300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3604d"
+    },
+    "imdb_id": "tt0480242",
+    "budget": 25000000.0,
+    "revenue": 68474305.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37255"
+    },
+    "imdb_id": "tt0089816",
+    "budget": 10000000.0,
+    "revenue": 6148000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a377cd"
+    },
+    "imdb_id": "tt1592525",
+    "budget": 20000000.0,
+    "revenue": 32948113.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a381b6"
+    },
+    "imdb_id": "tt0348258",
+    "budget": 420000.0,
+    "revenue": 1850000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a360c7"
+    },
+    "imdb_id": "tt0328828",
+    "budget": 55000000.0,
+    "revenue": 231449203.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37589"
+    },
+    "imdb_id": "tt1605783",
+    "budget": 17000000.0,
+    "revenue": 151119219.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38003"
+    },
+    "imdb_id": "tt3401882",
+    "budget": 22000000.0,
+    "revenue": 41087017.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36516"
+    },
+    "imdb_id": "tt0420294",
+    "budget": 16000000.0,
+    "revenue": 50517763.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3796b"
+    },
+    "imdb_id": "tt0104201",
+    "budget": 6750000.0,
+    "revenue": 279627.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38e13"
+    },
+    "imdb_id": "tt37997249",
+    "budget": 8000000.0,
+    "revenue": 27175568.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36a5b"
+    },
+    "imdb_id": "tt0081777",
+    "budget": 20000000.0,
+    "revenue": 22762571.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a367f6"
+    },
+    "imdb_id": "tt0114563",
+    "budget": 6000000.0,
+    "revenue": 29000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3873b"
+    },
+    "imdb_id": "tt11128440",
+    "budget": 7000000.0,
+    "revenue": 4737955.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37a52"
+    },
+    "imdb_id": "tt2113681",
+    "budget": 9250000.0,
+    "revenue": 51167572.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a365db"
+    },
+    "imdb_id": "tt0338309",
+    "budget": 3000000.0,
+    "revenue": 12469000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37ca8"
+    },
+    "imdb_id": "tt2321549",
+    "budget": 2000000.0,
+    "revenue": 10300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37f7f"
+    },
+    "imdb_id": "tt2057392",
+    "budget": 13000000.0,
+    "revenue": 18704595.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38af5"
+    },
+    "imdb_id": "tt23558280",
+    "budget": 18000000.0,
+    "revenue": 3300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36c6b"
+    },
+    "imdb_id": "tt0090799",
+    "budget": 3400000.0,
+    "revenue": 12000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36cc1"
+    },
+    "imdb_id": "tt0898367",
+    "budget": 32000000.0,
+    "revenue": 27635305.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36b35"
+    },
+    "imdb_id": "tt0058946",
+    "budget": 800000.0,
+    "revenue": 964028.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36642"
+    },
+    "imdb_id": "tt0094074",
+    "budget": 17000000.0,
+    "revenue": 36700000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a384f8"
+    },
+    "imdb_id": "tt5259822",
+    "budget": 5000000.0,
+    "revenue": 459051.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3762a"
+    },
+    "imdb_id": "tt0107284",
+    "budget": 2.0,
+    "revenue": 2850135.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a384c3"
+    },
+    "imdb_id": "tt8097030",
+    "budget": 175000000.0,
+    "revenue": 21813358.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37c63"
+    },
+    "imdb_id": "tt3165608",
+    "budget": 5000000.0,
+    "revenue": 10980157.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37750"
+    },
+    "imdb_id": "tt1572315",
+    "budget": 20000000.0,
+    "revenue": 47340586.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a370e9"
+    },
+    "imdb_id": "tt0266408",
+    "budget": 13500000.0,
+    "revenue": 145969.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35c60"
+    },
+    "imdb_id": "tt0038355",
+    "budget": 250000.0,
+    "revenue": 10682000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37cd2"
+    },
+    "imdb_id": "tt2261331",
+    "budget": 8000000.0,
+    "revenue": 4070789.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3613a"
+    },
+    "imdb_id": "tt0170016",
+    "budget": 123000000.0,
+    "revenue": 345800000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3641d"
+    },
+    "imdb_id": "tt0097368",
+    "budget": 16500000.0,
+    "revenue": 38900000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3718c"
+    },
+    "imdb_id": "tt1103153",
+    "budget": 75000000.0,
+    "revenue": 98159963.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36756"
+    },
+    "imdb_id": "tt0203019",
+    "budget": 32000000.0,
+    "revenue": 82300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3604c"
+    },
+    "imdb_id": "tt1060277",
+    "budget": 25000000.0,
+    "revenue": 170764026.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35fc3"
+    },
+    "imdb_id": "tt0107978",
+    "budget": 22000000.0,
+    "revenue": 10696210.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35fce"
+    },
+    "imdb_id": "tt0063787",
+    "budget": 73000.0,
+    "revenue": 8000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38347"
+    },
+    "imdb_id": "tt5669936",
+    "budget": 5000000.0,
+    "revenue": 112357.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a385eb"
+    },
+    "imdb_id": "tt2148388",
+    "budget": 120000.0,
+    "revenue": 300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37840"
+    },
+    "imdb_id": "tt2100411",
+    "budget": 8000000.0,
+    "revenue": 9000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35b24"
+    },
+    "imdb_id": "tt0333766",
+    "budget": 2500000.0,
+    "revenue": 26781723.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38cbc"
+    },
+    "imdb_id": "tt31193791",
+    "budget": 2000000.0,
+    "revenue": 6380079.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3883b"
+    },
+    "imdb_id": "tt13145534",
+    "budget": 4340000.0,
+    "revenue": 2329813.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a374b2"
+    },
+    "imdb_id": "tt0101373",
+    "budget": 36000000.0,
+    "revenue": 1345903.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a361b0"
+    },
+    "imdb_id": "tt0266452",
+    "budget": 55000000.0,
+    "revenue": 8400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a372fc"
+    },
+    "imdb_id": "tt0046000",
+    "budget": 1353000.0,
+    "revenue": 5393000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36267"
+    },
+    "imdb_id": "tt1029234",
+    "budget": 6500000.0,
+    "revenue": 1100000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38664"
+    },
+    "imdb_id": "tt9777666",
+    "budget": 200000000.0,
+    "revenue": 14400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35f74"
+    },
+    "imdb_id": "tt0165798",
+    "budget": 2000000.0,
+    "revenue": 9392768.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a360d0"
+    },
+    "imdb_id": "tt0071615",
+    "budget": 750000.0,
+    "revenue": 96262.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36560"
+    },
+    "imdb_id": "tt0088814",
+    "budget": 25000000.0,
+    "revenue": 21300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37f89"
+    },
+    "imdb_id": "tt4527664",
+    "budget": 1500.0,
+    "revenue": 53889.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a369a7"
+    },
+    "imdb_id": "tt1114740",
+    "budget": 26000000.0,
+    "revenue": 183293131.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3653d"
+    },
+    "imdb_id": "tt0097322",
+    "budget": 13000000.0,
+    "revenue": 18428904.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36772"
+    },
+    "imdb_id": "tt0114852",
+    "budget": 22000000.0,
+    "revenue": 9418365.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36492"
+    },
+    "imdb_id": "tt0089901",
+    "budget": 40000000.0,
+    "revenue": 14393902.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a371a4"
+    },
+    "imdb_id": "tt0023382",
+    "budget": 408000.0,
+    "revenue": 1223000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35d31"
+    },
+    "imdb_id": "tt0106965",
+    "budget": 20000000.0,
+    "revenue": 153698625.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38a2a"
+    },
+    "imdb_id": "tt0352132",
+    "budget": 9000.0,
+    "revenue": 327535.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3797b"
+    },
+    "imdb_id": "tt2199711",
+    "budget": 17000000.0,
+    "revenue": 51000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36294"
+    },
+    "imdb_id": "tt0293416",
+    "budget": 15000000.0,
+    "revenue": 4035384.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35a8e"
+    },
+    "imdb_id": "tt0084726",
+    "budget": 12000000.0,
+    "revenue": 96594943.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36901"
+    },
+    "imdb_id": "tt0105217",
+    "budget": 12000000.0,
+    "revenue": 37170057.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37716"
+    },
+    "imdb_id": "tt1656192",
+    "budget": 10000000.0,
+    "revenue": 3424648.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37f5f"
+    },
+    "imdb_id": "tt1608290",
+    "budget": 50000000.0,
+    "revenue": 56722693.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35cdf"
+    },
+    "imdb_id": "tt0102757",
+    "budget": 3000000.0,
+    "revenue": 1277404.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37f91"
+    },
+    "imdb_id": "tt4515684",
+    "budget": 1016549.0,
+    "revenue": 82392.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37a50"
+    },
+    "imdb_id": "tt2084989",
+    "budget": 100000.0,
+    "revenue": 444098.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38982"
+    },
+    "imdb_id": "tt21375602",
+    "budget": 2500000.0,
+    "revenue": 215586.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37177"
+    },
+    "imdb_id": "tt0119098",
+    "budget": 1000000.0,
+    "revenue": 51266.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35b7c"
+    },
+    "imdb_id": "tt0298130",
+    "budget": 48000000.0,
+    "revenue": 249348933.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3633a"
+    },
+    "imdb_id": "tt0295700",
+    "budget": 12600000.0,
+    "revenue": 28650575.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3856c"
+    },
+    "imdb_id": "tt5697572",
+    "budget": 95000000.0,
+    "revenue": 77276321.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36556"
+    },
+    "imdb_id": "tt0092618",
+    "budget": 3000000.0,
+    "revenue": 3221568.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a360d5"
+    },
+    "imdb_id": "tt0861689",
+    "budget": 25000000.0,
+    "revenue": 19844979.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3878b"
+    },
+    "imdb_id": "tt1879016",
+    "budget": 6300000.0,
+    "revenue": 15621194.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38da2"
+    },
+    "imdb_id": "tt31969655",
+    "budget": 15700000.0,
+    "revenue": 14177004.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a381f4"
+    },
+    "imdb_id": "tt1877830",
+    "budget": 185000000.0,
+    "revenue": 772775278.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38580"
+    },
+    "imdb_id": "tt5503686",
+    "budget": 20000000.0,
+    "revenue": 157563598.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a366b3"
+    },
+    "imdb_id": "tt0171363",
+    "budget": 80000000.0,
+    "revenue": 177311151.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37b2d"
+    },
+    "imdb_id": "tt2763304",
+    "budget": 18000000.0,
+    "revenue": 41681746.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36710"
+    },
+    "imdb_id": "tt0273923",
+    "budget": 18000000.0,
+    "revenue": 43300000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3702d"
+    },
+    "imdb_id": "tt0063056",
+    "budget": 4150000.0,
+    "revenue": 3230000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37c22"
+    },
+    "imdb_id": "tt2551378",
+    "budget": 7.0,
+    "revenue": 12.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36d5b"
+    },
+    "imdb_id": "tt0112679",
+    "budget": 15000000.0,
+    "revenue": 45000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3880a"
+    },
+    "imdb_id": "tt13345606",
+    "budget": 15000000.0,
+    "revenue": 147256372.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36787"
+    },
+    "imdb_id": "tt0111756",
+    "budget": 63000000.0,
+    "revenue": 25052000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36189"
+    },
+    "imdb_id": "tt0114614",
+    "budget": 25000000.0,
+    "revenue": 4064495.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36711"
+    },
+    "imdb_id": "tt0110971",
+    "budget": 40000000.0,
+    "revenue": 24332324.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38993"
+    },
+    "imdb_id": "tt15732324",
+    "budget": 7500000.0,
+    "revenue": 28000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3626e"
+    },
+    "imdb_id": "tt0098987",
+    "budget": 49000000.0,
+    "revenue": 20423389.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a383e8"
+    },
+    "imdb_id": "tt12390572",
+    "budget": 2620000.0,
+    "revenue": 492000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36990"
+    },
+    "imdb_id": "tt0134067",
+    "budget": 30000000.0,
+    "revenue": 100491683.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35b11"
+    },
+    "imdb_id": "tt0047478",
+    "budget": 2000000.0,
+    "revenue": 105000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38dd5"
+    },
+    "imdb_id": "tt33292348",
+    "budget": 1000.0,
+    "revenue": 1500.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a382f9"
+    },
+    "imdb_id": "tt2762506",
+    "budget": 1430000.0,
+    "revenue": 3554178.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3704d"
+    },
+    "imdb_id": "tt0097613",
+    "budget": 1.0,
+    "revenue": 4.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a376d8"
+    },
+    "imdb_id": "tt1611224",
+    "budget": 69000000.0,
+    "revenue": 116500000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3770b"
+    },
+    "imdb_id": "tt0372370",
+    "budget": 215000.0,
+    "revenue": 44126.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38bb8"
+    },
+    "imdb_id": "tt19406606",
+    "budget": 6500000.0,
+    "revenue": 12238643.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38dd8"
+    },
+    "imdb_id": "tt35425572",
+    "budget": 18000.0,
+    "revenue": 20000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3719c"
+    },
+    "imdb_id": "tt1253864",
+    "budget": 75000000.0,
+    "revenue": 226904017.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35b84"
+    },
+    "imdb_id": "tt0073195",
+    "budget": 7000000.0,
+    "revenue": 470653000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38319"
+    },
+    "imdb_id": "tt6168002",
+    "budget": 780000.0,
+    "revenue": 2200000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38256"
+    },
+    "imdb_id": "tt5813916",
+    "budget": 670000.0,
+    "revenue": 11378898.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37eb3"
+    },
+    "imdb_id": "tt3760922",
+    "budget": 18000000.0,
+    "revenue": 90632641.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a386a4"
+    },
+    "imdb_id": "tt9714030",
+    "budget": 5668000.0,
+    "revenue": 1348498.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a382e3"
+    },
+    "imdb_id": "tt6167894",
+    "budget": 610000.0,
+    "revenue": 3100000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38b40"
+    },
+    "imdb_id": "tt0342241",
+    "budget": 100.0,
+    "revenue": 100.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a375ed"
+    },
+    "imdb_id": "tt1634121",
+    "budget": 13000000.0,
+    "revenue": 3012210.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3839b"
+    },
+    "imdb_id": "tt7054636",
+    "budget": 20000000.0,
+    "revenue": 74747725.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38ad3"
+    },
+    "imdb_id": "tt27503400",
+    "budget": 3800000.0,
+    "revenue": 71924.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35bba"
+    },
+    "imdb_id": "tt0264464",
+    "budget": 52000000.0,
+    "revenue": 352114312.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38850"
+    },
+    "imdb_id": "tt14230388",
+    "budget": 25000000.0,
+    "revenue": 53857743.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38e80"
+    },
+    "imdb_id": "tt39308654",
+    "budget": 67.0,
+    "revenue": 420.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37771"
+    },
+    "imdb_id": "tt1540128",
+    "budget": 35000000.0,
+    "revenue": 30962335.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3756d"
+    },
+    "imdb_id": "tt1694542",
+    "budget": 400000.0,
+    "revenue": 252000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36ba3"
+    },
+    "imdb_id": "tt0054692",
+    "budget": 2000000.0,
+    "revenue": 8400000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37e17"
+    },
+    "imdb_id": "tt1791681",
+    "budget": 3250000.0,
+    "revenue": 3250000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37ed5"
+    },
+    "imdb_id": "tt2288044",
+    "budget": 2000000.0,
+    "revenue": 276792.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a386d4"
+    },
+    "imdb_id": "tt4741504",
+    "budget": 3100000.0,
+    "revenue": 196401.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35ea9"
+    },
+    "imdb_id": "tt0118632",
+    "budget": 5000000.0,
+    "revenue": 19868354.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35e66"
+    },
+    "imdb_id": "tt0499448",
+    "budget": 225000000.0,
+    "revenue": 419665568.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a389f4"
+    },
+    "imdb_id": "tt17505010",
+    "budget": 50000000.0,
+    "revenue": 38735702.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a35fee"
+    },
+    "imdb_id": "tt0279781",
+    "budget": 12000000.0,
+    "revenue": 12517488.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a37629"
+    },
+    "imdb_id": "tt0301730",
+    "budget": 7750000.0,
+    "revenue": 1372469.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a382fe"
+    },
+    "imdb_id": "tt6587640",
+    "budget": 90000000.0,
+    "revenue": 49276818.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a369db"
+    },
+    "imdb_id": "tt0374330",
+    "budget": 10000000.0,
+    "revenue": 6106178.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36610"
+    },
+    "imdb_id": "tt0076618",
+    "budget": 7500000.0,
+    "revenue": 169015869.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3768c"
+    },
+    "imdb_id": "tt1512888",
+    "budget": 7500000.0,
+    "revenue": 20000000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a381ad"
+    },
+    "imdb_id": "tt1666185",
+    "budget": 40000000.0,
+    "revenue": 55668698.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36f83"
+    },
+    "imdb_id": "tt0303353",
+    "budget": 40000.0,
+    "revenue": 1434436.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38e60"
+    },
+    "imdb_id": "tt23847450",
+    "budget": 67000.0,
+    "revenue": 141000.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36b44"
+    },
+    "imdb_id": "tt0085204",
+    "budget": 980385.0,
+    "revenue": 2536531.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38329"
+    },
+    "imdb_id": "tt7131870",
+    "budget": 30100000.0,
+    "revenue": 870325439.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a3881a"
+    },
+    "imdb_id": "tt3278540",
+    "budget": 6100000.0,
+    "revenue": 769234.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a36f39"
+    },
+    "imdb_id": "tt0047417",
+    "budget": 298780.0,
+    "revenue": 1531755.0
+  },
+  {
+    "_id": {
+      "$oid": "6b1c3b9d591b638cc0a38e22"
+    },
+    "imdb_id": "tt13554070",
+    "budget": 17642.0,
+    "revenue": 39204.0
+  }
+]

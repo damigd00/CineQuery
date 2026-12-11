@@ -1,0 +1,216 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "progetto_dms.film",
+    "parsedQuery": {
+      "$and": [
+        {
+          "generi": {
+            "$eq": "Sci-Fi"
+          }
+        },
+        {
+          "anno": {
+            "$gte": 2010
+          }
+        },
+        {
+          "valutazioni.numero_voti": {
+            "$gte": 10000
+          }
+        },
+        {
+          "valutazioni.voto_medio": {
+            "$gte": 7.5
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "720F3CEB",
+    "planCacheShapeHash": "720F3CEB",
+    "planCacheKey": "740DF163",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 115,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "LIMIT",
+      "limitAmount": 20,
+      "inputStage": {
+        "stage": "FETCH",
+        "nss": "progetto_dms.film",
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nss": "progetto_dms.film",
+          "keyPattern": {
+            "generi": 1,
+            "valutazioni.voto_medio": -1,
+            "valutazioni.numero_voti": -1,
+            "anno": 1
+          },
+          "indexName": "idx_film_genere_voto_anno",
+          "isMultiKey": true,
+          "multiKeyPaths": {
+            "generi": [
+              "generi"
+            ],
+            "valutazioni.voto_medio": [],
+            "valutazioni.numero_voti": [],
+            "anno": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "generi": [
+              "[\"Sci-Fi\", \"Sci-Fi\"]"
+            ],
+            "valutazioni.voto_medio": [
+              "[inf, 7.5]"
+            ],
+            "valutazioni.numero_voti": [
+              "[inf, 10000]"
+            ],
+            "anno": [
+              "[2010, inf]"
+            ]
+          }
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 20,
+    "executionTimeMillis": 0,
+    "executionTimeMicros": 550,
+    "totalKeysExamined": 72,
+    "totalDocsExamined": 20,
+    "executionStages": {
+      "isCached": false,
+      "stage": "LIMIT",
+      "nReturned": 20,
+      "executionTimeMillisEstimate": 0,
+      "works": 73,
+      "advanced": 20,
+      "needTime": 52,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "limitAmount": 20,
+      "inputStage": {
+        "stage": "FETCH",
+        "nReturned": 20,
+        "executionTimeMillisEstimate": 0,
+        "works": 72,
+        "advanced": 20,
+        "needTime": 52,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 0,
+        "nss": "progetto_dms.film",
+        "docsExamined": 20,
+        "alreadyHasObj": 0,
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nReturned": 20,
+          "executionTimeMillisEstimate": 0,
+          "works": 72,
+          "advanced": 20,
+          "needTime": 52,
+          "needYield": 0,
+          "saveState": 0,
+          "restoreState": 0,
+          "isEOF": 0,
+          "nss": "progetto_dms.film",
+          "keyPattern": {
+            "generi": 1,
+            "valutazioni.voto_medio": -1,
+            "valutazioni.numero_voti": -1,
+            "anno": 1
+          },
+          "indexName": "idx_film_genere_voto_anno",
+          "isMultiKey": true,
+          "multiKeyPaths": {
+            "generi": [
+              "generi"
+            ],
+            "valutazioni.voto_medio": [],
+            "valutazioni.numero_voti": [],
+            "anno": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "generi": [
+              "[\"Sci-Fi\", \"Sci-Fi\"]"
+            ],
+            "valutazioni.voto_medio": [
+              "[inf, 7.5]"
+            ],
+            "valutazioni.numero_voti": [
+              "[inf, 10000]"
+            ],
+            "anno": [
+              "[2010, inf]"
+            ]
+          },
+          "keysExamined": 72,
+          "seeks": 53,
+          "dupsTested": 20,
+          "dupsDropped": 0,
+          "peakTrackedMemBytes": 190
+        }
+      }
+    }
+  },
+  "queryShapeHash": "98F4ACAAA4BBAE40C5417287E0EBA5F6B9140E8185426D96D557B528D6BA4C70",
+  "peakTrackedMemBytes": 190,
+  "command": {
+    "find": "film",
+    "filter": {
+      "generi": "Sci-Fi",
+      "anno": {
+        "$gte": 2010
+      },
+      "valutazioni.voto_medio": {
+        "$gte": 7.5
+      },
+      "valutazioni.numero_voti": {
+        "$gte": 10000
+      }
+    },
+    "sort": {
+      "valutazioni.voto_medio": -1,
+      "valutazioni.numero_voti": -1
+    },
+    "limit": 20,
+    "$db": "progetto_dms"
+  },
+  "serverInfo": {
+    "host": "MacBook-Air-di-Daniele-3.local",
+    "port": 27017,
+    "version": "9.0.4",
+    "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0
+}
