@@ -38,6 +38,19 @@ def main() -> None:
         "idx_film_genere_voto_anno",
     )
 
+    # 4. Indice su persone.nome (OP2)
+    assicura_indice(db["persone"], [("nome", ASCENDING)], "idx_persone_nome")
+
+    # 5. Indice multikey su cast/crew (OP2)
+    assicura_indice(
+        db["film"],
+        [
+            ("cast_e_crew.id_persona", ASCENDING),
+            ("cast_e_crew.ruolo", ASCENDING),
+        ],
+        "idx_film_cast_persona_ruolo",
+    )
+
     print("Indici creati/verificati con successo.")
 
 

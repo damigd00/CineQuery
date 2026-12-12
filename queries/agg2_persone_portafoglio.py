@@ -1,6 +1,6 @@
 from pymongo import MongoClient
 
-RUOLO = "actor"  # Usa "director" per i registi o "actor" per gli attori
+RUOLI = ["actor", "actress"]  # Usa ["director"] per i registi
 ORDINA_PER = "ricavi_totali"  # Usa "ricavi_totali" o "roi_portafoglio_percentuale"
 BUDGET_MINIMO = 100_000_000  # Soglia minima di budget per considerare spese rilevanti
 
@@ -15,37 +15,26 @@ def main():
             else "roi_portafoglio_percentuale"
         )
         pipeline = [
-            {"$unwind": "$cast_e_crew"},
-            {"$match": {"cast_e_crew.ruolo": RUOLO}},
-            # Deduplica la coppia (persona, film) mantenendo il titolo del film.
-            {
-                "$group": {
-                    "_id": {"persona": "$cast_e_crew.id_persona", "film": "$_id"},
-                    "titolo": {"$first": "$titolo"},
-                }
-            },
+            {"$match": {"budget": {"$gte": BUDGET_MINIMO}, "revenue": {"$gte": 0}}},
             {
                 "$lookup": {
-                    "from": "finanze",
-                    "localField": "_id.film",
-                    "foreignField": "imdb_id",
-                    "as": "finanze",
+                    "from": "film",
+                    "localField": "imdb_id",
+                    "foreignField": "_id",
+                    "as": "film",
                 }
             },
-            {"$unwind": "$finanze"},
-            {
-                "$match": {
-                    "finanze.budget": {"$gte": BUDGET_MINIMO},
-                    "finanze.revenue": {"$gte": 0},
-                }
-            },
+            {"$unwind": "$film"},
+            {"$unwind": "$film.cast_e_crew"},
+            {"$match": {"film.cast_e_crew.ruolo": {"$in": RUOLI}}},
+            {"$group": {"_id": {"persona": "$film.cast_e_crew.id_persona", "film": "$imdb_id"}, "titolo": {"$first": "$film.titolo"}, "budget": {"$first": "$budget"}, "revenue": {"$first": "$revenue"}}},
             {
                 "$group": {
                     "_id": "$_id.persona",
                     "film_considerati": {"$sum": 1},
                     "titoli_film": {"$addToSet": "$titolo"},
-                    "budget_totale": {"$sum": "$finanze.budget"},
-                    "ricavi_totali": {"$sum": "$finanze.revenue"},
+                    "budget_totale": {"$sum": "$budget"},
+                    "ricavi_totali": {"$sum": "$revenue"},
                 }
             },
             {
@@ -80,7 +69,7 @@ def main():
                 "$project": {
                     "_id": 1,
                     "nome": {"$ifNull": ["$persona.nome", "Nome non disponibile"]},
-                    "ruolo": {"$literal": RUOLO},
+                    "ruolo": {"$literal": "/".join(RUOLI)},
                     "film_considerati": 1,
                     "titoli_film": 1,
                     "budget_totale": 1,
@@ -91,7 +80,7 @@ def main():
             {"$sort": {sort_field: -1}},
             {"$limit": 20},
         ]
-        for doc in db.film.aggregate(pipeline, allowDiskUse=True):
+        for doc in db.finanze.aggregate(pipeline, allowDiskUse=True):
             print(doc)
     finally:
         client.close()

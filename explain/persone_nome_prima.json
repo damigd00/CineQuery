@@ -1,0 +1,87 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "progetto_dms.persone",
+    "parsedQuery": {
+      "nome": {
+        "$regex": "^Christopher Nolan"
+      }
+    },
+    "indexFilterSet": false,
+    "queryHash": "13D1A185",
+    "planCacheShapeHash": "13D1A185",
+    "planCacheKey": "16BE45C6",
+    "optimizationTimeMillis": 4,
+    "optimizationTimeMicros": 4211,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "COLLSCAN",
+      "filter": {
+        "nome": {
+          "$regex": "^Christopher Nolan"
+        }
+      },
+      "nss": "progetto_dms.persone",
+      "direction": "forward"
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 16,
+    "executionTimeMillis": 9250,
+    "executionTimeMicros": 9250223,
+    "totalKeysExamined": 0,
+    "totalDocsExamined": 15776173,
+    "executionStages": {
+      "isCached": false,
+      "stage": "COLLSCAN",
+      "filter": {
+        "nome": {
+          "$regex": "^Christopher Nolan"
+        }
+      },
+      "nReturned": 16,
+      "executionTimeMillisEstimate": 8870,
+      "works": 15776174,
+      "advanced": 16,
+      "needTime": 15776157,
+      "needYield": 0,
+      "saveState": 288,
+      "restoreState": 288,
+      "isEOF": 1,
+      "nss": "progetto_dms.persone",
+      "direction": "forward",
+      "docsExamined": 15776173,
+      "seeks": 0
+    }
+  },
+  "queryShapeHash": "56C68CB27F01957C6C4ACD749973BA42B8E861506C051DEED13E889A18C22A53",
+  "command": {
+    "find": "persone",
+    "filter": {
+      "nome": {
+        "$regex": "^Christopher Nolan"
+      }
+    },
+    "$db": "progetto_dms"
+  },
+  "serverInfo": {
+    "host": "MacBook-Air-di-Daniele-3.local",
+    "port": 27017,
+    "version": "9.0.4",
+    "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0
+}

@@ -12,7 +12,7 @@
     "planCacheShapeHash": "68725659",
     "planCacheKey": "B2BEAA88",
     "optimizationTimeMillis": 0,
-    "optimizationTimeMicros": 108,
+    "optimizationTimeMicros": 191,
     "maxIndexedOrSolutionsReached": false,
     "maxIndexedAndSolutionsReached": false,
     "maxScansToExplodeReached": false,
@@ -49,8 +49,8 @@
   "executionStats": {
     "executionSuccess": true,
     "nReturned": 1,
-    "executionTimeMillis": 0,
-    "executionTimeMicros": 767,
+    "executionTimeMillis": 1,
+    "executionTimeMicros": 1035,
     "totalKeysExamined": 1,
     "totalDocsExamined": 1,
     "executionStages": {

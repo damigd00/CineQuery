@@ -10,39 +10,29 @@ def main():
     try:
         campo_ordinamento = "revenue" if ORDINA_PER == "revenue" else "roi_percentuale"
         pipeline = [
+            {"$match": {"budget": {"$gte": BUDGET_MINIMO}, "revenue": {"$gte": 0}}},
             {
                 "$lookup": {
-                    "from": "finanze",
-                    "localField": "_id",
-                    "foreignField": "imdb_id",
-                    "as": "dati_finanziari",
+                    "from": "film",
+                    "localField": "imdb_id",
+                    "foreignField": "_id",
+                    "as": "film",
                 }
             },
-            {"$unwind": "$dati_finanziari"},
-            {
-                "$match": {
-                    "dati_finanziari.budget": {"$gte": BUDGET_MINIMO},
-                    "dati_finanziari.revenue": {"$gte": 0},
-                }
-            },
+            {"$unwind": "$film"},
             {
                 "$project": {
-                    "_id": 1,
-                    "titolo": 1,
-                    "anno": 1,
-                    "budget": "$dati_finanziari.budget",
-                    "revenue": "$dati_finanziari.revenue",
+                    "_id": "$film._id",
+                    "titolo": "$film.titolo",
+                    "anno": "$film.anno",
+                    "budget": 1,
+                    "revenue": 1,
                     "roi_percentuale": {
                         "$multiply": [
                             {
                                 "$divide": [
-                                    {
-                                        "$subtract": [
-                                            "$dati_finanziari.revenue",
-                                            "$dati_finanziari.budget",
-                                        ]
-                                    },
-                                    "$dati_finanziari.budget",
+                                    {"$subtract": ["$revenue", "$budget"]},
+                                    "$budget",
                                 ]
                             },
                             100,
@@ -53,7 +43,7 @@ def main():
             {"$sort": {campo_ordinamento: -1}},
             {"$limit": 20},
         ]
-        for doc in db.film.aggregate(pipeline, allowDiskUse=True):
+        for doc in db.finanze.aggregate(pipeline, allowDiskUse=True):
             print(doc)
     finally:
         client.close()

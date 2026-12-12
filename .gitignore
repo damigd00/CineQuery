@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+dataset/*.tsv
+dataset/*.csv
+dataset/*.gz

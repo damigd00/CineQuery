@@ -1,3 +1,4 @@
+import json
 import pandas as pd
 import numpy as np
 from pymongo import MongoClient, UpdateOne
@@ -12,6 +13,18 @@ db = client["progetto_dms"]
 collezione_film = db["film"]
 
 print("Inizio elaborazione a blocchi di title.principals.tsv...")
+
+def parse_personaggi(valore):
+    if valore is None: return None
+    try:
+        lista = json.loads(valore)
+        return lista if isinstance(lista, list) else [str(lista)]
+    except (ValueError, TypeError):
+        return [str(valore)]
+
+# Prima del ciclo rimuove i crediti esistenti per rendere l'import idempotente.
+collezione_film.update_many({}, {"$unset": {"cast_e_crew": ""}})
+print("Rimosso il cast/crew esistente prima dell'import.")
 
 chunk_size = 100000
 contatore_righe = 0
@@ -36,7 +49,7 @@ for chunk in pd.read_csv(principals_file, sep='\t', na_values='\\N', chunksize=c
                 "id_persona": row['nconst'],
                 "ruolo": row['category'],
                 # Aggiungiamo il nome del personaggio solo se esiste
-                "personaggio": row['characters'] if pd.notna(row['characters']) else None
+                "personaggio": parse_personaggi(row['characters']) if pd.notna(row['characters']) else None
             }
             cast_list.append(membro)
             

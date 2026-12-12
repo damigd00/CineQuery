@@ -14,7 +14,7 @@ Progetto MongoDB per analizzare catalogo, cast e crew, dati economici e premi Os
 Installazione delle dipendenze:
 
 ```bash
-python3 -m pip install pymongo pandas numpy
+python3 -m pip install -r requirements.txt
 ```
 
 ## Struttura
@@ -85,11 +85,7 @@ python3 import/import_cast.py
 
 Lo script aggiunge a ogni film presente in `film` i membri di cast e crew estratti da `title.principals.tsv`.
 
-Nota: lo script aggiunge gli elementi con `$push`. Rimuovere o svuotare manualmente l'array `cast_e_crew` prima di una nuova esecuzione completa se si vuole evitare duplicati nel cast:
-
-```javascript
-db.film.updateMany({}, { $unset: { cast_e_crew: "" } })
-```
+Nota: lo script usa `$unset` sull'intero array `cast_e_crew` prima di elaborare i blocchi, poi aggiunge i crediti con `$push`; una nuova esecuzione completa non duplica il cast.
 
 ### 4. Rimuovere eventuali duplicati dei film
 
@@ -97,7 +93,7 @@ db.film.updateMany({}, { $unset: { cast_e_crew: "" } })
 python3 import/pulisci_duplicati.py
 ```
 
-Eseguire dopo il caricamento del cast e prima di importare finanze e Oscar: la pulizia elimina documenti `film`, quindi i riferimenti finanziari e Oscar vengono importati solo quando il catalogo è definitivo. Per ogni gruppo con stesso titolo e anno, lo script privilegia i record già referenziati e poi quelli con più voti e cast più completo.
+Eseguire dopo il caricamento del cast e prima di importare finanze e Oscar: la prima esecuzione trova entrambe le collezioni vuote, quindi il criterio di priorità sui film referenziati non è ancora attivo. Per ogni gruppo con stesso titolo e anno, lo script privilegia prima i record già referenziati da `finanze` o `oscar` e poi quelli con più voti e cast più completo. Rilanciare lo script dopo gli import 5 e 6 attiva pienamente il criterio sui riferimenti; in ogni caso rimuove anche i riferimenti pendenti nei documenti `persone`.
 
 ### 5. Importare i dati finanziari
 
@@ -133,7 +129,9 @@ Gli indici creati sono:
 
 - `finanze.imdb_id`;
 - `oscar.FilmId`;
-- indice composto ESR su `film`: `generi`, `valutazioni.voto_medio`, `valutazioni.numero_voti`, `anno`.
+- indice composto ESR su `film`: `generi`, `valutazioni.voto_medio`, `valutazioni.numero_voti`, `anno`;
+- `persone.nome`;
+- indice multikey su `film`: `cast_e_crew.id_persona`, `cast_e_crew.ruolo`.
 
 ## Misurare gli indici
 

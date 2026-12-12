@@ -126,6 +126,34 @@ def main() -> None:
         limit=20,
     )
 
+    misura_test(
+        nome_test="persone_nome",
+        coll=db["persone"],
+        keys=[("nome", ASCENDING)],
+        index_name="idx_persone_nome",
+        filtro={"nome": {"$regex": "^Christopher Nolan"}},
+    )
+
+    misura_test(
+        nome_test="film_cast_persona",
+        coll=db["film"],
+        keys=[
+            ("cast_e_crew.id_persona", ASCENDING),
+            ("cast_e_crew.ruolo", ASCENDING),
+        ],
+        index_name="idx_film_cast_persona_ruolo",
+        filtro={
+            "cast_e_crew": {
+                "$elemMatch": {
+                    "id_persona": "nm0634240",
+                    "ruolo": "director",
+                }
+            }
+        },
+        sort_spec=[("anno", DESCENDING)],
+        limit=20,
+    )
+
 
 if __name__ == "__main__":
     main()

@@ -10,13 +10,58 @@ schemi = {
             "bsonType": "object",
             "required": ["_id", "titolo"],
             "properties": {
-                "_id": {"bsonType": "string"},
+                "_id": {"bsonType": "string", "pattern": "^tt\\d+$"},
                 "titolo": {"bsonType": "string"},
                 "anno": {"bsonType": ["int", "long", "null"]},
                 "durata": {"bsonType": ["int", "long", "null"]},
                 "generi": {"bsonType": ["array", "null"]},
-                "valutazioni": {"bsonType": ["object", "null"]},
-                "cast_e_crew": {"bsonType": ["array", "null"]}
+                "valutazioni": {
+                    "oneOf": [
+                        {
+                            "bsonType": "object",
+                            "properties": {
+                                "voto_medio": {
+                                    "bsonType": ["double", "int"],
+                                    "minimum": 0,
+                                    "maximum": 10,
+                                },
+                                "numero_voti": {
+                                    "bsonType": ["int", "long"],
+                                    "minimum": 0,
+                                },
+                            },
+                        },
+                        {"bsonType": "null"},
+                    ]
+                },
+                "cast_e_crew": {
+                    "oneOf": [
+                        {
+                            "bsonType": "array",
+                            "items": {
+                                "bsonType": "object",
+                                "required": ["id_persona", "ruolo"],
+                                "properties": {
+                                    "id_persona": {
+                                        "bsonType": "string",
+                                        "pattern": "^nm\\d+$",
+                                    },
+                                    "ruolo": {"bsonType": "string"},
+                                    "personaggio": {
+                                        "oneOf": [
+                                            {
+                                                "bsonType": "array",
+                                                "items": {"bsonType": "string"},
+                                            },
+                                            {"bsonType": "null"},
+                                        ]
+                                    },
+                                },
+                            },
+                        },
+                        {"bsonType": "null"},
+                    ]
+                }
             }
         }
     },
@@ -25,7 +70,7 @@ schemi = {
             "bsonType": "object",
             "required": ["_id", "nome"],
             "properties": {
-                "_id": {"bsonType": "string"},
+                "_id": {"bsonType": "string", "pattern": "^nm\\d+$"},
                 "nome": {"bsonType": "string"},
                 "anno_nascita": {"bsonType": ["int", "long", "null"]},
                 "anno_morte": {"bsonType": ["int", "long", "null"]},
@@ -41,8 +86,8 @@ schemi = {
             "properties": {
                 "_id": {"bsonType": "objectId"},
                 "imdb_id": {"bsonType": "string"},
-                "budget": {"bsonType": ["int", "long", "double", "null"]},
-                "revenue": {"bsonType": ["int", "long", "double", "null"]}
+                "budget": {"bsonType": ["int", "long", "double", "null"], "minimum": 0},
+                "revenue": {"bsonType": ["int", "long", "double", "null"], "minimum": 0}
             }
         }
     },

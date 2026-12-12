@@ -30,8 +30,8 @@
     "queryHash": "720F3CEB",
     "planCacheShapeHash": "720F3CEB",
     "planCacheKey": "740DF163",
-    "optimizationTimeMillis": 0,
-    "optimizationTimeMicros": 115,
+    "optimizationTimeMillis": 1,
+    "optimizationTimeMicros": 1578,
     "maxIndexedOrSolutionsReached": false,
     "maxIndexedAndSolutionsReached": false,
     "maxScansToExplodeReached": false,
@@ -89,8 +89,8 @@
   "executionStats": {
     "executionSuccess": true,
     "nReturned": 20,
-    "executionTimeMillis": 0,
-    "executionTimeMicros": 550,
+    "executionTimeMillis": 3,
+    "executionTimeMicros": 3511,
     "totalKeysExamined": 72,
     "totalDocsExamined": 20,
     "executionStages": {

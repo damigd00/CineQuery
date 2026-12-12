@@ -1,7 +1,7 @@
 import re
 from pymongo import MongoClient
 
-NOME_PERSONA = "Christopher Nolan"  # Inserisci il nome (anche parziale) da cercare
+NOME_PERSONA = "Christopher Nolan"  # inizio del nome (case-sensitive)
 RUOLO = "director"  # Imposta "actor" o "director" per filtrare il ruolo, oppure None per tutti
 
 
@@ -9,8 +9,8 @@ def main():
     client = MongoClient("mongodb://localhost:27017/")
     db = client["progetto_dms"]
     try:
-        # 1. Cerca gli _id delle persone che corrispondono al nome (case-insensitive)
-        pattern = re.compile(re.escape(NOME_PERSONA), re.IGNORECASE)
+        # 1. Cerca gli _id delle persone che corrispondono all'inizio del nome
+        pattern = re.compile("^" + re.escape(NOME_PERSONA))
         persone_trovate = list(db.persone.find({"nome": pattern}, {"_id": 1, "nome": 1}))
 
         if not persone_trovate:

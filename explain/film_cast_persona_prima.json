@@ -1,0 +1,168 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "progetto_dms.film",
+    "parsedQuery": {
+      "cast_e_crew": {
+        "$elemMatch": {
+          "$and": [
+            {
+              "id_persona": {
+                "$eq": "nm0634240"
+              }
+            },
+            {
+              "ruolo": {
+                "$eq": "director"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "indexFilterSet": false,
+    "queryHash": "1994638C",
+    "planCacheShapeHash": "1994638C",
+    "planCacheKey": "D7F7D65D",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 637,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "SORT",
+      "sortPattern": {
+        "anno": -1
+      },
+      "memLimit": 104857600,
+      "limitAmount": 20,
+      "type": "simple",
+      "inputStage": {
+        "stage": "COLLSCAN",
+        "filter": {
+          "cast_e_crew": {
+            "$elemMatch": {
+              "$and": [
+                {
+                  "id_persona": {
+                    "$eq": "nm0634240"
+                  }
+                },
+                {
+                  "ruolo": {
+                    "$eq": "director"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "nss": "progetto_dms.film",
+        "direction": "forward"
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 14,
+    "executionTimeMillis": 534,
+    "executionTimeMicros": 534399,
+    "totalKeysExamined": 0,
+    "totalDocsExamined": 754968,
+    "executionStages": {
+      "isCached": false,
+      "stage": "SORT",
+      "nReturned": 14,
+      "executionTimeMillisEstimate": 522,
+      "works": 754984,
+      "advanced": 14,
+      "needTime": 754969,
+      "needYield": 0,
+      "saveState": 15,
+      "restoreState": 15,
+      "isEOF": 1,
+      "sortPattern": {
+        "anno": -1
+      },
+      "memLimit": 104857600,
+      "limitAmount": 20,
+      "type": "simple",
+      "totalDataSizeSorted": 24298,
+      "usedDisk": false,
+      "spills": 0,
+      "spilledRecords": 0,
+      "spilledBytes": 0,
+      "spilledDataStorageSize": 0,
+      "peakTrackedMemBytes": 24298,
+      "inputStage": {
+        "stage": "COLLSCAN",
+        "filter": {
+          "cast_e_crew": {
+            "$elemMatch": {
+              "$and": [
+                {
+                  "id_persona": {
+                    "$eq": "nm0634240"
+                  }
+                },
+                {
+                  "ruolo": {
+                    "$eq": "director"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "nReturned": 14,
+        "executionTimeMillisEstimate": 522,
+        "works": 754969,
+        "advanced": 14,
+        "needTime": 754954,
+        "needYield": 0,
+        "saveState": 15,
+        "restoreState": 15,
+        "isEOF": 1,
+        "nss": "progetto_dms.film",
+        "direction": "forward",
+        "docsExamined": 754968,
+        "seeks": 0
+      }
+    }
+  },
+  "queryShapeHash": "0E7CF0BAC1F45F02028F774AD22A100274ACC4A290D9796C9DF93884AD948527",
+  "peakTrackedMemBytes": 24298,
+  "command": {
+    "find": "film",
+    "filter": {
+      "cast_e_crew": {
+        "$elemMatch": {
+          "id_persona": "nm0634240",
+          "ruolo": "director"
+        }
+      }
+    },
+    "sort": {
+      "anno": -1
+    },
+    "limit": 20,
+    "$db": "progetto_dms"
+  },
+  "serverInfo": {
+    "host": "MacBook-Air-di-Daniele-3.local",
+    "port": 27017,
+    "version": "9.0.4",
+    "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0
+}

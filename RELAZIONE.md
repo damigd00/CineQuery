@@ -54,7 +54,7 @@ Il progetto realizza il backend documentale di CineQuery, una piattaforma di ana
     {
       "id_persona": "nm0000138",
       "ruolo": "actor",
-      "personaggio": "[\"Cobb\"]"
+      "personaggio": ["Cobb"]
     },
     {
       "id_persona": "nm0634240",
@@ -138,9 +138,7 @@ Il progetto realizza il backend documentale di CineQuery, una piattaforma di ana
 
 ## 3. Validazione (max 100 parole)
 
-Lo script [applica_validatori.py](./schema/applica_validatori.py) applica `$jsonSchema`. In `film`, `_id` e `titolo` sono stringhe obbligatorie; `anno`/`durata` int, long o null; `generi`/`cast_e_crew` array o null; `valutazioni` oggetto o null. In `persone`, `_id`/`nome` sono stringhe obbligatorie; anni int, long o null, professioni/riferimenti array o null. Questi tipi prevengono dati malformati e identificativi mancanti. In `finanze`, `_id` è ObjectId, `imdb_id` stringa obbligatoria, budget/ricavi numeri o null; in `oscar`, `_id` è ObjectId, `FilmId` stringa obbligatoria e metadati stringhe o null. 
-
-**Vincolo non imposto e motivazione:** nello schema non si richiedono budget e ricavi positivi, così sono ammessi dati finanziari mancanti; l'import scarta comunque i valori non positivi. Gli importatori verificano i riferimenti tra collezioni.
+Lo script [applica_validatori.py](./schema/applica_validatori.py) applica `$jsonSchema` con `validationLevel: moderate`. In `film`, `_id` deve iniziare con `tt` seguito da cifre, `valutazioni` è un oggetto con voto medio `0–10` e numero voti non negativo, oppure null, mentre `cast_e_crew` contiene oggetti con `id_persona` valido, ruolo stringa e personaggio come array di stringhe oppure null. In `persone`, `_id` segue il formato `nm` più cifre. In `finanze`, budget e ricavi sono numeri o null, ma non negativi. I tipi multipli usano `bsonType` con array e gli oggetti/array ammettono esplicitamente null tramite `oneOf`.
 
 **Esempio di inserimento rifiutato:** [applica_validatori.py](./schema/applica_validatori.py) → `anno` deve essere int/long/null → MongoDB restituisce l'errore di validazione:
 
@@ -180,9 +178,11 @@ Document failed validation, full error: {'index': 0, 'code': 121, 'errmsg': 'Doc
 
 | Indice | OP servite | Stage prima → dopo | docsExamined prima → dopo | keysExamined prima → dopo | nReturned | ms prima → dopo | File explain |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| `finanze.imdb_id` (`1`) | OP3, OP4, OP5 | `COLLSCAN` → `FETCH -> IXSCAN` | `13487` → `1` | `0` → `1` | `1` | `5` → `1` | `explain/finanze_imdb_id_prima.json`, `explain/finanze_imdb_id_dopo.json` |
-| `oscar.FilmId` (`1`) | OP4 | `COLLSCAN` → `FETCH -> IXSCAN` | `1945` → `1` | `0` → `1` | `1` | `1` → `0` | `explain/oscar_filmid_prima.json`, `explain/oscar_filmid_dopo.json` |
-| `film` (`generi: 1`, `valutazioni.voto_medio: -1`, `valutazioni.numero_voti: -1`, `anno: 1`) | OP1 | `SORT -> COLLSCAN` → `LIMIT -> FETCH -> IXSCAN` | `754968` → `20` | `0` → `72` | `20` | `293` → `0` | `explain/film_op1_esr_prima.json`, `explain/film_op1_esr_dopo.json` |
+| `finanze.imdb_id` (`1`) | OP3, OP4, OP5 | `COLLSCAN` → `FETCH -> IXSCAN` | `13487` → `1` | `0` → `1` | `1` | `19` → `4` | `explain/finanze_imdb_id_prima.json`, `explain/finanze_imdb_id_dopo.json` |
+| `oscar.FilmId` (`1`) | OP4 | `COLLSCAN` → `FETCH -> IXSCAN` | `1945` → `1` | `0` → `1` | `1` | `1` → `1` | `explain/oscar_filmid_prima.json`, `explain/oscar_filmid_dopo.json` |
+| `film` (`generi: 1`, `valutazioni.voto_medio: -1`, `valutazioni.numero_voti: -1`, `anno: 1`) | OP1 | `SORT -> COLLSCAN` → `LIMIT -> FETCH -> IXSCAN` | `754968` → `20` | `0` → `72` | `20` | `4076` → `3` | `explain/film_op1_esr_prima.json`, `explain/film_op1_esr_dopo.json` |
+| `persone.nome` (`1`) | OP2 | `COLLSCAN` → `FETCH -> IXSCAN` | `15776173` → `16` | `0` → `17` | `16` | `9250` → `0` | `explain/persone_nome_prima.json`, `explain/persone_nome_dopo.json` |
+| `film` (`cast_e_crew.id_persona: 1`, `cast_e_crew.ruolo: 1`, multikey) | OP2 | `SORT -> COLLSCAN` → `SORT -> FETCH -> IXSCAN` | `754968` → `14` | `0` → `14` | `14` | `534` → `0` | `explain/film_cast_persona_prima.json`, `explain/film_cast_persona_dopo.json` |
 
 *(Nota: i valori `0 ms` indicano tempi sub-millisecondo arrotondati da MongoDB, non un'esecuzione a tempo zero.)*
 
@@ -213,13 +213,16 @@ Individua su `finanze` i bilanci con budget almeno pari alla soglia minima (`$gt
 ### B. Pipeline di aggregation
 
 #### AG1 ([agg1_roi_film.py](./queries/agg1_roi_film.py) — OP3): Classifica dei film per incasso totale (`revenue`) o ROI percentuale
-Collega `film` a `finanze`, filtra i bilanci con budget di almeno `10.000.000` e ricavo non negativo, calcola il ROI e restituisce i primi `20` risultati:
+Partendo da `finanze`, filtra i bilanci con budget di almeno `10.000.000` e ricavo non negativo, collega i film tramite `imdb_id`, calcola il ROI e restituisce i primi `20` risultati:
 
 | Stage | Ruolo (1 riga) |
 | :--- | :--- |
-| `$lookup` \vert{} Collega ogni film al relativo documento in `finanze` tramite `_id` e `imdb_id`. \vert{} \vert{} `$unwind` | Appiattisce l'array `dati_finanziari` per accedere direttamente a `budget` e `revenue`. |
-| `$match` \vert{} Filtra i record con budget almeno pari alla soglia minima e incasso non negativo. \vert{} \vert{} `$project` | Espone i campi del film, i valori economici e calcola `roi_percentuale`. |
-| `$sort` \vert{} Ordina i film per `roi_percentuale` (o `revenue`) decrescente. \vert{} \vert{} `$limit` | Trattiene i primi 20 risultati riducendo il volume restituito. |
+| `$match` | Filtra in `finanze` i bilanci con budget almeno pari alla soglia minima e ricavo non negativo. |
+| `$lookup` | Collega ogni bilancio al film tramite `imdb_id` e `film._id`. |
+| `$unwind` | Appiattisce l'array `film` associato al bilancio. |
+| `$project` | Espone i dati del film, budget e ricavi e calcola `roi_percentuale`. |
+| `$sort` | Ordina per `roi_percentuale` o `revenue` decrescente. |
+| `$limit` | Trattiene i primi 20 risultati. |
 
 **L'ordine degli stage influisce sulle prestazioni?**
 Sì: filtrare presto i documenti non validi o sotto soglia riduce i calcoli successivi, mentre mettere `$sort` prima di `$limit` garantisce il taglio dopo l'ordinamento.
@@ -227,23 +230,24 @@ Sì: filtrare presto i documenti non validi o sotto soglia riduce i calcoli succ
 ---
 
 #### AG2 ([agg2_persone_portafoglio.py](./queries/agg2_persone_portafoglio.py) — OP3): Registi o attori per ricavi complessivi e ROI di portafoglio
-Lo script espande `cast_e_crew`, seleziona il ruolo impostato in `RUOLO` (default `"actor"`), deduplica le coppie persona-film e collega i bilanci. Dopo il join filtra budget di almeno `100.000.000` e ricavi non negativi, poi calcola le metriche aggregate e restituisce i primi `20` risultati:
+Lo script parte da `finanze`, filtra bilanci con budget di almeno `100.000.000` e ricavi non negativi, collega i film e espande `cast_e_crew`. Seleziona i ruoli `actor` e `actress` (il ruolo copre quindi entrambi), deduplica la coppia persona-film ed evita doppi conteggi, quindi aggrega per persona e restituisce i primi `20` risultati:
 
 | Stage | Ruolo (1 riga) |
 | :--- | :--- |
-| `$unwind` (`cast_e_crew`) | Espande i membri di cast e crew di ciascun film per analizzare i singoli crediti. |
-| `$match` (`ruolo`) | Seleziona il ruolo target (`"director"` o `"actor"`) prima di eseguire i join. |
-| `$group` (dedup) | Raggruppa per `(persona, film)` evitando doppi conteggi e conservando `titolo`. |
-| `$lookup` / `$unwind` (`finanze`) | Recupera i dati economici associati a ciascun film tramite `imdb_id`. |
-| `$match` (bilanci) | Dopo il join, filtra su `budget >= 100.000.000` e incassi non negativi. |
-| `$group` (persona) | Calcola numero film, elenco `titoli_film`, `budget_totale` e `ricavi_totali` per persona. |
-| `$project` (ROI) | Calcola `roi_portafoglio_percentuale` sul totale aggregato di budget e ricavi. |
-| `$lookup` / `$unwind` (`persone`) | Collega l'anagrafica in `persone` preservando i record senza corrispondenza. |
+| `$match` (bilanci) | Filtra in `finanze` budget minimo e ricavi non negativi. |
+| `$lookup` (`film`) | Collega i bilanci ai film tramite `imdb_id` e `_id`. |
+| `$unwind` (`film`) | Appiattisce l'array `film` associato al bilancio. |
+| `$unwind` (`cast_e_crew`) | Espande i singoli membri di cast e crew di ogni film. |
+| `$match` (`ruolo`) | Seleziona `actor` e `actress`, oppure `director` impostando `RUOLI`. |
+| `$group` (dedup) | Raggruppa per `(persona, film)` evitando doppi conteggi anche con `imdb_id` ripetuti. |
+| `$group` (persona) | Conta i film e somma budget e ricavi per persona, raccogliendo i titoli. |
+| `$project` (ROI) | Calcola `roi_portafoglio_percentuale` sul totale aggregato. |
+| `$lookup` / `$unwind` (`persone`) | Collega l'anagrafica conservando i record senza corrispondenza. |
 | `$project` (output) | Espone nome, ruolo, titoli considerati e metriche di portafoglio. |
-| `$sort` / `$limit` | Ordina per `roi_portafoglio_percentuale` (o `ricavi_totali`) decrescente e limita a 20. |
+| `$sort` / `$limit` | Ordina il portafoglio e limita a 20 risultati. |
 
 **L'ordine degli stage influisce sulle prestazioni?**
-Sì: filtrare il ruolo prima del `$lookup` riduce i crediti; il filtro sul budget deve invece seguire il join e l'`$unwind`, perché quei campi provengono da `finanze`. Il raggruppamento per persona precede il join con `persone` e l'ordinamento finale.
+Sì: partire da `finanze` limita subito i bilanci rilevanti; il `$match` sul ruolo segue il join con `film` perché il credito è incorporato nel documento film. Il primo `$group` riduce i duplicati persona-film prima delle aggregazioni per persona e del join finale con `persone`.
 
 ---
 
