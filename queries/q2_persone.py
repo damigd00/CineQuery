@@ -1,4 +1,3 @@
-import re
 from pymongo import MongoClient
 
 NOME_PERSONA = "Christopher Nolan"  # inizio del nome (case-sensitive)
@@ -10,8 +9,13 @@ def main():
     db = client["progetto_dms"]
     try:
         # 1. Cerca gli _id delle persone che corrispondono all'inizio del nome
-        pattern = re.compile("^" + re.escape(NOME_PERSONA))
-        persone_trovate = list(db.persone.find({"nome": pattern}, {"_id": 1, "nome": 1}))
+        filtro_nome = {
+            "nome": {
+                "$gte": NOME_PERSONA,
+                "$lt": NOME_PERSONA + "\U0010FFFF",
+            }
+        }
+        persone_trovate = list(db.persone.find(filtro_nome, {"_id": 1, "nome": 1}))
 
         if not persone_trovate:
             print(f"Nessuna persona trovata con nome contenente '{NOME_PERSONA}'.")

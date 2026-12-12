@@ -3,16 +3,25 @@
   "queryPlanner": {
     "namespace": "progetto_dms.persone",
     "parsedQuery": {
-      "nome": {
-        "$regex": "^Christopher Nolan"
-      }
+      "$and": [
+        {
+          "nome": {
+            "$lt": "Christopher Nolan\udbff\udfff"
+          }
+        },
+        {
+          "nome": {
+            "$gte": "Christopher Nolan"
+          }
+        }
+      ]
     },
     "indexFilterSet": false,
-    "queryHash": "13D1A185",
-    "planCacheShapeHash": "13D1A185",
-    "planCacheKey": "16BE45C6",
-    "optimizationTimeMillis": 4,
-    "optimizationTimeMicros": 4211,
+    "queryHash": "E92FC9FD",
+    "planCacheShapeHash": "E92FC9FD",
+    "planCacheKey": "3AF44D8E",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 108,
     "maxIndexedOrSolutionsReached": false,
     "maxIndexedAndSolutionsReached": false,
     "maxScansToExplodeReached": false,
@@ -21,9 +30,18 @@
       "isCached": false,
       "stage": "COLLSCAN",
       "filter": {
-        "nome": {
-          "$regex": "^Christopher Nolan"
-        }
+        "$and": [
+          {
+            "nome": {
+              "$lt": "Christopher Nolan\udbff\udfff"
+            }
+          },
+          {
+            "nome": {
+              "$gte": "Christopher Nolan"
+            }
+          }
+        ]
       },
       "nss": "progetto_dms.persone",
       "direction": "forward"
@@ -33,26 +51,35 @@
   "executionStats": {
     "executionSuccess": true,
     "nReturned": 16,
-    "executionTimeMillis": 9250,
-    "executionTimeMicros": 9250223,
+    "executionTimeMillis": 2583,
+    "executionTimeMicros": 2583858,
     "totalKeysExamined": 0,
     "totalDocsExamined": 15776173,
     "executionStages": {
       "isCached": false,
       "stage": "COLLSCAN",
       "filter": {
-        "nome": {
-          "$regex": "^Christopher Nolan"
-        }
+        "$and": [
+          {
+            "nome": {
+              "$lt": "Christopher Nolan\udbff\udfff"
+            }
+          },
+          {
+            "nome": {
+              "$gte": "Christopher Nolan"
+            }
+          }
+        ]
       },
       "nReturned": 16,
-      "executionTimeMillisEstimate": 8870,
+      "executionTimeMillisEstimate": 2343,
       "works": 15776174,
       "advanced": 16,
       "needTime": 15776157,
       "needYield": 0,
-      "saveState": 288,
-      "restoreState": 288,
+      "saveState": 85,
+      "restoreState": 85,
       "isEOF": 1,
       "nss": "progetto_dms.persone",
       "direction": "forward",
@@ -60,12 +87,13 @@
       "seeks": 0
     }
   },
-  "queryShapeHash": "56C68CB27F01957C6C4ACD749973BA42B8E861506C051DEED13E889A18C22A53",
+  "queryShapeHash": "C3ABFE088DAA79AC7A9CF6BE5EE0184EB782E5654A7FD8C8CE637446B3ABBDD6",
   "command": {
     "find": "persone",
     "filter": {
       "nome": {
-        "$regex": "^Christopher Nolan"
+        "$gte": "Christopher Nolan",
+        "$lt": "Christopher Nolan\udbff\udfff"
       }
     },
     "$db": "progetto_dms"

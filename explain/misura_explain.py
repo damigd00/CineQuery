@@ -131,7 +131,12 @@ def main() -> None:
         coll=db["persone"],
         keys=[("nome", ASCENDING)],
         index_name="idx_persone_nome",
-        filtro={"nome": {"$regex": "^Christopher Nolan"}},
+        filtro={
+            "nome": {
+                "$gte": "Christopher Nolan",
+                "$lt": "Christopher Nolan" + "\U0010FFFF",
+            }
+        },
     )
 
     misura_test(
